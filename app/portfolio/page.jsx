@@ -19,6 +19,7 @@ const sections = [
     items: [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
+        role: "Apuração e redação da reportagem.",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
         featured: true,
         year: "2026",
@@ -143,6 +144,7 @@ const sections = [
     items: [
       {
         title: "Revista Liderança doTERRA",
+        role: "Redação de textos para a edição 6.",
         featured: true,
         thumbnail: { src: "/portfolio/lideranca.jpg", alt: "Capa da edição 6 da Revista Liderança doTERRA" },
         links: [
