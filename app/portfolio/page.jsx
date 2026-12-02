@@ -17,6 +17,7 @@ const sections = [
     items: [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
+        thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
         featured: true,
         year: "2026",
         description: "Com perdas anuais de R$ 60 bilhões, setor enfrenta lacuna de proteção de 91% e adota precificação dinâmica para conter riscos extremos.",
@@ -29,6 +30,7 @@ const sections = [
       },
       {
         title: "Infraestrutura brasileira incorpora risco climático e redefine modelo de concessões e investimentos",
+        thumbnail: { src: "/portfolio/infraestrutura.jpg", alt: "Retrato da reportagem sobre resiliência na infraestrutura" },
         year: "2025",
         description: "Após as enchentes no Rio Grande do Sul, governo e concessionárias ampliam recursos e exigências de resiliência.",
         links: [
@@ -40,6 +42,7 @@ const sections = [
       },
       {
         title: "Ritmo para cumprir meta de universalização do saneamento é insuficiente",
+        thumbnail: { src: "/portfolio/saneamento.jpg", alt: "Gráficos da reportagem sobre saneamento" },
         year: "2025",
         description: "Mesmo com ampliação de investimentos e infraestrutura, país ainda avança lentamente e mantém desigualdades regionais.",
         links: [
@@ -51,6 +54,7 @@ const sections = [
       },
       {
         title: "Caem os alertas de desmatamento na Amazônia",
+        thumbnail: { src: "/portfolio/amazonia.jpg", alt: "Área desmatada fotografada na reportagem sobre a Amazônia" },
         year: "2023",
         description: "Queda de 42,5% nos alertas reflete avanço da fiscalização ambiental e ações dos governos federal e estaduais.",
         links: [
@@ -69,6 +73,7 @@ const sections = [
     items: [
       {
         title: "Idosos LGBTQIA+ são empurrados de volta para o armário",
+        thumbnail: { src: "/portfolio/genero.jpg", alt: "Duas pessoas na imagem da reportagem sobre envelhecimento LGBTQIA+" },
         year: "2025",
         description: "Geração que inaugurou o orgulho LGBTQIA+ enfrenta preconceitos antigos dentro e fora da família e no próprio sistema de saúde.",
         links: [
