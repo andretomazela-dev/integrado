@@ -246,7 +246,7 @@ export default function PortfolioPage() {
               Reportagens, campanhas e projetos editoriais
             </h1>
             <p className="mt-5 max-w-2xl text-[17px] leading-[1.9] text-[#475569]">
-              Uma seleção do meu trabalho em jornalismo, comunicação em saúde e edição de revistas.
+              Uma seleção do meu trabalho em jornalismo, comunicação corporativa e edição de revistas.
             </p>
             <div className="mt-6">
               <MaterialLink href={curriculo} className={pillClass}>Ver currículo (PDF)</MaterialLink>
