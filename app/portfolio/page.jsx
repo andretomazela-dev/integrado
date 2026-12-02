@@ -3,7 +3,7 @@ import { useEffect } from "react";
 
 export default function PortfolioRedirect() {
   useEffect(() => {
-    window.location.href = "https://bit.ly/PortfolioAndreTomazela";
+    window.location.href = "https://drive.google.com/drive/folders/1ZSttp2dvNJzzaAQVb8IXh6YnRX-i0CcB";
   }, []);
 
   return (
