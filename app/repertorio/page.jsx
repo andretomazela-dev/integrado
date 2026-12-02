@@ -227,6 +227,13 @@ export default function RepertorioPage() {
 
             </div>
 
+            <a
+              href="/portfolio"
+              className="mt-8 inline-flex items-center rounded-full border border-[#FFD7C2] bg-white px-5 py-2.5 text-[13px] font-medium text-[#FF4D00] transition hover:bg-[#FFF4EE]"
+            >
+              Ver portfólio completo
+            </a>
+
           </div>
 
         </section>
