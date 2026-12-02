@@ -10,6 +10,8 @@ export const metadata = {
 const acervo = "https://drive.google.com/drive/folders/1ZSttp2dvNJzzaAQVb8IXh6YnRX-i0CcB";
 const curriculo = "https://drive.google.com/file/d/1FdpjKVigfv5LI7KbOtG394cW_SrfNU_b/view?usp=drivesdk";
 
+const campaignRole = "Planejamento e estratégia da campanha, briefing à agência e coordenação da aprovação e da distribuição das peças, com acompanhamento de métricas.";
+
 const sections = [
   {
     id: "valor",
@@ -95,6 +97,7 @@ const sections = [
     items: [
       {
         title: "Maio Roxo",
+        role: campaignRole,
         featured: true,
         thumbnail: { src: "/portfolio/maio-roxo.jpg", alt: "Cartaz da campanha Maio Roxo" },
         description: "Campanha sobre doenças inflamatórias intestinais.",
@@ -107,6 +110,7 @@ const sections = [
       },
       {
         title: "Março Amarelo",
+        role: campaignRole,
         thumbnail: { src: "/portfolio/marco-amarelo.jpg", alt: "Peça da campanha Março Amarelo" },
         description: "Campanha sobre endometriose.",
         links: [
@@ -218,6 +222,12 @@ function WorkCard({ item, featured = false }) {
           </h3>
           {item.description && !featured && (
             <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">{item.description}</p>
+          )}
+          {item.role && (
+            <div className="mt-4 text-[14px] leading-relaxed text-[#475569]">
+              <p className="font-semibold text-[#0F172A]">Minha atuação</p>
+              <p>{item.role}</p>
+            </div>
           )}
         </div>
       </div>
