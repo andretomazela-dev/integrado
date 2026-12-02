@@ -119,7 +119,7 @@ export default function Manifesto() {
             </h2>
 
             <p className="mt-4 text-gray-700">
-              A Tomazela | Estratégia &amp; Comunicação nasceu para conectar
+              A Tomazela | Estratégia e Conteúdo nasceu para conectar
               marcas e projetos a públicos que compartilham valores reais. Aqui,
               a comunicação vai além do marketing: constrói narrativas,
               fortalece causas e amplia vozes que precisam ser ouvidas.

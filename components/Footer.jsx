@@ -57,10 +57,10 @@ export default function Footer() {
           {/* COLUNA 1 */}
           <div>
            <Image
-  src="/brand/svg/tomazela-logo-horizontal-branco-transparente.svg"
-  alt="Tomazela | Estratégia & Comunicação"
-  width={190}
-  height={56}
+  src="/brand/svg/tomazela-fundo-escuro.svg"
+  alt="Tomazela | Estratégia e Conteúdo"
+  width={629}
+  height={193}
   priority
   className="w-auto h-[56px]"
 />
@@ -176,7 +176,7 @@ export default function Footer() {
         {/* BASE */}
         <div className="mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <p className="text-xs text-white/40">
-            © {new Date().getFullYear()} Tomazela | Estratégia & Comunicação
+            © {new Date().getFullYear()} Tomazela | Estratégia e Conteúdo
           </p>
 
           <p className="text-xs text-white/30">

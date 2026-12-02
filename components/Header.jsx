@@ -28,15 +28,15 @@ export default function Header() {
   className="flex items-center pt-[2px]"
 >
   <Image
-    src="/brand/svg/tomazela-logo-horizontal-transparente.svg"
-    alt="Tomazela"
-    width={440}
-    height={120}
+    src="/brand/svg/tomazela-principal.svg"
+    alt="Tomazela — Estratégia e Conteúdo"
+    width={629}
+    height={193}
     priority
     className={`w-auto transition-all duration-200 ${
       scrolled
-        ? "h-[42px] md:h-[60px]"
-        : "h-[48px] md:h-[68px]"
+        ? "h-[40px] md:h-[52px]"
+        : "h-[46px] md:h-[58px]"
     }`}
   />
 </Link>

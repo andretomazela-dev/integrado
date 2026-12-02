@@ -4,7 +4,7 @@ import "./globals.css";
 import Analytics from "./analytics";
 
 export const metadata = {
-  title: "Tomazela | Estratégia & Comunicação",
+  title: "Tomazela | Estratégia e Conteúdo",
 
   description:
     "Comunicação sob medida para marcas e organizações de impacto.",
