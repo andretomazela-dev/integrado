@@ -14,7 +14,7 @@ export default function PortfolioRedirect() {
       <p className="text-gray-600 mt-2">
         Se não for redirecionado automaticamente,{" "}
         <a
-          href="https://bit.ly/PortfolioAndreTomazela"
+          href="https://drive.google.com/drive/folders/1ZSttp2dvNJzzaAQVb8IXh6YnRX-i0CcB"
           className="text-orange-600 underline"
         >
           clique aqui
