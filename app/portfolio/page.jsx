@@ -90,6 +90,19 @@ const sections = [
             url: "https://drive.google.com/file/d/19nXk1DJqAsxc68Xr_8sNgZNEkrrUWlG1/view?usp=drivesdk"
           }
         ]
+      },
+      {
+        title: "De Baku a Belém: como destravar bilhões ao clima",
+        edition: "Especial COP30",
+        year: "2025",
+        description: "O roteiro de Baku a Belém e o esforço para mobilizar financiamento climático até 2035.",
+        thumbnail: { src: "/portfolio/o-globo-cop30.jpg", alt: "Título e infográfico da reportagem no especial de O Globo sobre a COP30" },
+        links: [
+          {
+            title: "Ver reportagem na edição impressa",
+            url: "https://drive.google.com/file/d/18gBRykTA-HxVXCWDg5DnUKm9mbegoYQn/view?usp=drivesdk"
+          }
+        ]
       }
     ]
   },
