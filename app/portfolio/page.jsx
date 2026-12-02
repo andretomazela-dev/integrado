@@ -71,6 +71,29 @@ const sections = [
     archive: "https://drive.google.com/drive/folders/1QzEVlylwRetjbioczSBc7H66FNHxw__B"
   },
   {
+    id: "o-globo",
+    title: "O Globo",
+    items: [
+      {
+        title: "Após COP31 sem acordo, ONGs cobram dinheiro para tirar compromissos climáticos do papel",
+        edition: "Especial COP31",
+        year: "2026",
+        description: "Organizações da sociedade civil cobram financiamento para adaptação climática e acesso direto de povos indígenas aos fundos florestais.",
+        thumbnail: { src: "/portfolio/o-globo-cop31.jpg", alt: "Recorte da reportagem no especial de O Globo sobre a COP31" },
+        links: [
+          {
+            title: "Ler reportagem",
+            url: "https://oglobo.globo.com/mundo/clima-e-ciencia/noticia/2026/11/30/apos-cop31-sem-acordo-ongs-cobram-dinheiro-para-tirar-compromissos-climaticos-do-papel.ghtml"
+          },
+          {
+            title: "Ver edição impressa (PDF)",
+            url: "https://drive.google.com/file/d/19nXk1DJqAsxc68Xr_8sNgZNEkrrUWlG1/view?usp=drivesdk"
+          }
+        ]
+      }
+    ]
+  },
+  {
     id: "genero",
     title: "Gênero e Número",
     items: [
@@ -202,6 +225,7 @@ function MaterialLink({ href, children, className = "text-[14px] font-medium tex
 
 function WorkCard({ item, featured = false }) {
   const summary = featured ? item.featuredSummary : item.role;
+  const byline = item.category || [item.edition, item.year].filter(Boolean).join(" · ");
 
   return (
     <article className="flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
@@ -217,9 +241,9 @@ function WorkCard({ item, featured = false }) {
           />
         )}
         <div className="min-w-0">
-          {(item.category || item.year) && (
+          {byline && (
             <p className="mb-3 text-[11px] uppercase tracking-[0.14em] text-[#64748B]">
-              {item.category || item.year}
+              {byline}
             </p>
           )}
           <h3 className="text-[18px] md:text-[20px] leading-[1.15] tracking-[-0.03em] font-[720] text-[#0F172A]">
