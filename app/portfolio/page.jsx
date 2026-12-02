@@ -98,7 +98,7 @@ const sections = [
     items: [
       {
         title: "Maio Roxo",
-        featuredSummary: "Como analista sênior, planejamento e execução de campanhas institucionais.",
+        featuredSummary: "Planejamento e execução de campanhas institucionais.",
         role: campaignRole,
         featured: true,
         thumbnail: { src: "/portfolio/maio-roxo.jpg", alt: "Cartaz da campanha Maio Roxo" },
