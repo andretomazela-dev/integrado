@@ -82,11 +82,11 @@ const sections = [
         thumbnail: { src: "/portfolio/o-globo-cop31.jpg", alt: "Recorte da reportagem no especial de O Globo sobre a COP31" },
         links: [
           {
-            title: "Ler reportagem",
+            title: "Ler reportagem online",
             url: "https://oglobo.globo.com/mundo/clima-e-ciencia/noticia/2026/11/30/apos-cop31-sem-acordo-ongs-cobram-dinheiro-para-tirar-compromissos-climaticos-do-papel.ghtml"
           },
           {
-            title: "Ver edição impressa (PDF)",
+            title: "Ver edição impressa",
             url: "https://drive.google.com/file/d/19nXk1DJqAsxc68Xr_8sNgZNEkrrUWlG1/view?usp=drivesdk"
           }
         ]
@@ -99,7 +99,7 @@ const sections = [
         thumbnail: { src: "/portfolio/o-globo-cop30.jpg", alt: "Título e infográfico da reportagem no especial de O Globo sobre a COP30" },
         links: [
           {
-            title: "Ver reportagem na edição impressa",
+            title: "Ver edição impressa",
             url: "https://drive.google.com/file/d/18gBRykTA-HxVXCWDg5DnUKm9mbegoYQn/view?usp=drivesdk"
           }
         ]
