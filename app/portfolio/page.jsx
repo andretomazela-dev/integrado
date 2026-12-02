@@ -19,7 +19,7 @@ const sections = [
     items: [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
-        role: "Reportagem e redação.",
+        featuredSummary: "Apuração e redação de matérias para cadernos e revistas especiais do Valor Econômico.",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
         featured: true,
         year: "2026",
@@ -98,6 +98,7 @@ const sections = [
     items: [
       {
         title: "Maio Roxo",
+        featuredSummary: "Como analista sênior, planejamento e execução de campanhas institucionais.",
         role: campaignRole,
         featured: true,
         thumbnail: { src: "/portfolio/maio-roxo.jpg", alt: "Cartaz da campanha Maio Roxo" },
@@ -144,7 +145,7 @@ const sections = [
     items: [
       {
         title: "Revista Liderança doTERRA",
-        role: "Reportagem e redação para a edição 6.",
+        featuredSummary: "Reportagem e redação para a Revista Liderança da doTERRA.",
         featured: true,
         thumbnail: { src: "/portfolio/lideranca.jpg", alt: "Capa da edição 6 da Revista Liderança doTERRA" },
         links: [
@@ -200,6 +201,8 @@ function MaterialLink({ href, children, className = "text-[14px] font-medium tex
 }
 
 function WorkCard({ item, featured = false }) {
+  const summary = featured ? item.featuredSummary : item.role;
+
   return (
     <article className="flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
       <div className="flex items-start gap-4">
@@ -225,14 +228,12 @@ function WorkCard({ item, featured = false }) {
           {item.description && !featured && (
             <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">{item.description}</p>
           )}
-          {item.role && (
-            <div className="mt-4 text-[14px] leading-relaxed text-[#475569]">
-              <p className="font-semibold text-[#0F172A]">Minha atuação</p>
-              <p>{item.role}</p>
-            </div>
-          )}
         </div>
       </div>
+
+      {summary && (
+        <p className="mt-4 text-[14px] leading-relaxed text-[#475569]">{summary}</p>
+      )}
 
       <ul className="mt-auto space-y-2 pt-6">
         {(featured ? item.links.slice(0, 1) : item.links).map(({ url, title }) => (
