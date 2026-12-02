@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -16,6 +17,7 @@ const sections = [
     items: [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
+        featured: true,
         year: "2026",
         description: "Com perdas anuais de R$ 60 bilhões, setor enfrenta lacuna de proteção de 91% e adota precificação dinâmica para conter riscos extremos.",
         links: [
@@ -88,6 +90,8 @@ const sections = [
     items: [
       {
         title: "Maio Roxo",
+        featured: true,
+        thumbnail: { src: "/portfolio/maio-roxo.jpg", alt: "Cartaz da campanha Maio Roxo" },
         description: "Campanha sobre doenças inflamatórias intestinais.",
         links: [
           {
@@ -98,6 +102,7 @@ const sections = [
       },
       {
         title: "Março Amarelo",
+        thumbnail: { src: "/portfolio/marco-amarelo.jpg", alt: "Peça da campanha Março Amarelo" },
         description: "Campanha sobre endometriose.",
         links: [
           {
@@ -108,6 +113,7 @@ const sections = [
       },
       {
         title: "Dr. News",
+        thumbnail: { src: "/portfolio/dr-news.jpg", alt: "Capa da terceira edição de 2020 do Dr. News" },
         description: "Informativo para médicos.",
         links: [
           {
@@ -128,6 +134,8 @@ const sections = [
     items: [
       {
         title: "Revista Liderança doTERRA",
+        featured: true,
+        thumbnail: { src: "/portfolio/lideranca.jpg", alt: "Capa da edição 6 da Revista Liderança doTERRA" },
         links: [
           {
             title: "Edição 6 (PDF)",
@@ -137,6 +145,7 @@ const sections = [
       },
       {
         title: "Revista BB Com VC",
+        thumbnail: { src: "/portfolio/bb-com-vc.jpg", alt: "Página da matéria O mais rápido do mundo nas piscinas" },
         description: "O mais rápido do mundo nas piscinas.",
         links: [
           {
@@ -147,6 +156,7 @@ const sections = [
       },
       {
         title: "Revista MakeUP Profissional",
+        thumbnail: { src: "/portfolio/makeup.jpg", alt: "Capa da edição 22 da Revista MakeUP Profissional" },
         description: "Redação e edição.",
         links: [
           {
@@ -163,6 +173,10 @@ const sections = [
   }
 ];
 
+const featuredWorks = sections.flatMap(({ title, items }) =>
+  items.filter((item) => item.featured).map((item) => ({ ...item, category: title === "Revistas" ? undefined : title }))
+);
+
 const headingClass = "text-[28px] tracking-[-0.03em] font-[750] text-[#0F172A]";
 const pillClass = "inline-flex items-center rounded-full border border-[#D9DDE3] bg-white px-5 py-2.5 text-[11px] uppercase tracking-[0.08em] text-[#64748B] transition hover:border-[#FF4D00] hover:text-[#FF4D00]";
 
@@ -174,13 +188,51 @@ function MaterialLink({ href, children, className = "text-[14px] font-medium tex
   );
 }
 
+function WorkCard({ item, featured = false }) {
+  return (
+    <article className="flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+      <div className="flex items-start gap-4">
+        {item.thumbnail && (
+          <Image
+            src={item.thumbnail.src}
+            alt={item.thumbnail.alt}
+            width={72}
+            height={96}
+            loading={featured ? "eager" : "lazy"}
+            className="h-24 w-[72px] shrink-0 rounded-md border border-[#E7E8EA] object-contain"
+          />
+        )}
+        <div className="min-w-0">
+          {(item.category || item.year) && (
+            <p className="mb-3 text-[11px] uppercase tracking-[0.14em] text-[#64748B]">
+              {item.category || item.year}
+            </p>
+          )}
+          <h3 className="text-[18px] md:text-[20px] leading-[1.15] tracking-[-0.03em] font-[720] text-[#0F172A]">
+            {item.title}
+          </h3>
+          {item.description && !featured && (
+            <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">{item.description}</p>
+          )}
+        </div>
+      </div>
+
+      <ul className="mt-auto space-y-2 pt-6">
+        {(featured ? item.links.slice(0, 1) : item.links).map(({ url, title }) => (
+          <li key={url}><MaterialLink href={url}>{title}</MaterialLink></li>
+        ))}
+      </ul>
+    </article>
+  );
+}
+
 export default function PortfolioPage() {
   return (
     <>
       <Header />
 
       <main className="bg-[#F7F7F5] text-[#0F172A]">
-        <section className="container pt-16 pb-14 md:pt-20 md:pb-16">
+        <section className="container pt-12 pb-10 md:pt-16">
           <span className="text-[10px] uppercase tracking-[0.24em] text-[#FF4D00] font-semibold">
             Portfólio
           </span>
@@ -188,6 +240,21 @@ export default function PortfolioPage() {
             <h1 className="text-[34px] md:text-[48px] leading-[1.02] tracking-[-0.05em] font-[750] text-[#0F172A]">
               Reportagens, campanhas e projetos editoriais
             </h1>
+            <p className="mt-5 max-w-2xl text-[17px] leading-[1.9] text-[#475569]">
+              Uma seleção do meu trabalho em jornalismo, comunicação em saúde e edição de revistas.
+            </p>
+            <div className="mt-6">
+              <MaterialLink href={curriculo} className={pillClass}>Ver currículo (PDF)</MaterialLink>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="destaques-titulo" className="container pb-12 md:pb-16">
+          <h2 id="destaques-titulo" className={headingClass}>Trabalhos em destaque</h2>
+          <div className="mt-6 grid gap-5 lg:grid-cols-3">
+            {featuredWorks.map((item) => (
+              <WorkCard key={item.title} item={item} featured />
+            ))}
           </div>
 
           <nav aria-label="Seções do portfólio" className="mt-10 flex flex-wrap gap-3">
@@ -205,22 +272,7 @@ export default function PortfolioPage() {
 
               <div className="mt-10 grid gap-7 md:grid-cols-2 xl:grid-cols-3">
                 {items.map((item) => (
-                  <article key={item.title} className="flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-8 transition hover:-translate-y-1 hover:shadow-lg">
-                    {item.year && (
-                      <span className="mb-5 text-[10px] uppercase tracking-[0.14em] text-[#64748B]">{item.year}</span>
-                    )}
-                    <h3 className="text-[18px] md:text-[20px] leading-[1.15] tracking-[-0.03em] font-[720] text-[#0F172A]">
-                      {item.title}
-                    </h3>
-                    {item.description && (
-                      <p className="mt-5 text-[15px] leading-[1.85] text-[#475569]">{item.description}</p>
-                    )}
-                    <ul className="mt-auto space-y-2 pt-7">
-                      {item.links.map(({ url, title: label }) => (
-                        <li key={url}><MaterialLink href={url}>{label}</MaterialLink></li>
-                      ))}
-                    </ul>
-                  </article>
+                  <WorkCard key={item.title} item={item} />
                 ))}
               </div>
 
