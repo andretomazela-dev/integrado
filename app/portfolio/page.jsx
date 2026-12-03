@@ -402,7 +402,7 @@ export default function PortfolioPage() {
         </section>
 
         <section aria-labelledby="destaques-titulo" className="container pb-12 md:pb-16">
-          <h2 id="destaques-titulo" className={headingClass}>Trabalhos em destaque</h2>
+          <h2 id="destaques-titulo" className={`mt-8 ${headingClass}`}>Trabalhos em destaque</h2>
           <div className="mt-6 grid gap-5 lg:grid-cols-3">
             {featuredWorks.map((item) => (
               <WorkCard key={item.title} item={item} featured />
