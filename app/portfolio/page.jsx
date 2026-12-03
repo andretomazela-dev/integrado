@@ -76,6 +76,8 @@ const sections = [
     items: [
       {
         title: "Após COP31 sem acordo, ONGs cobram dinheiro para tirar compromissos climáticos do papel",
+        featured: true,
+        featuredSummary: "Reportagem sobre a cobrança por financiamento climático após a COP31.",
         edition: "Especial COP31",
         year: "2026",
         description: "Organizações da sociedade civil cobram financiamento para adaptação climática e acesso direto de povos indígenas aos fundos florestais.",
@@ -134,9 +136,7 @@ const sections = [
     items: [
       {
         title: "Maio Roxo",
-        featuredSummary: "Planejamento e execução de campanhas institucionais.",
         role: campaignRole,
-        featured: true,
         thumbnail: { src: "/portfolio/maio-roxo.jpg", alt: "Cartaz da campanha Maio Roxo" },
         description: "Campanha sobre doenças inflamatórias intestinais.",
         links: [
@@ -181,8 +181,6 @@ const sections = [
     items: [
       {
         title: "Revista Liderança doTERRA",
-        featuredSummary: "Reportagem e redação para a Revista Liderança da doTERRA.",
-        featured: true,
         thumbnail: { src: "/portfolio/lideranca.jpg", alt: "Capa da edição 6 da Revista Liderança doTERRA" },
         links: [
           {
@@ -241,16 +239,32 @@ const regionalCoverage = [
   { outlet: "SB Notícias", url: "https://sbnoticias.com.br/noticia/Rota-Mogiana-nova-concessionaria-comeca-a-operar-domingo-com-investimento-de-R-94-bilhoes-em-rodovias-do-interior-de-SP/232636" },
 ];
 
-const featuredWorks = sections.flatMap(({ title, items }) =>
-  items.filter((item) => item.featured).map((item) => ({ ...item, category: title === "Revistas" ? undefined : title }))
-);
+const rotaMogianaImage = {
+  src: "/portfolio/rota-mogiana-veja.webp",
+  alt: "Vista aérea de um entroncamento rodoviário da Rota Mogiana",
+};
+
+const featuredWorks = [
+  ...sections.flatMap(({ title, items }) =>
+    items.filter((item) => item.featured).map((item) => ({ ...item, category: title }))
+  ),
+  {
+    title: "Rota Mogiana",
+    category: "Assessoria de Imprensa",
+    featuredSummary: "Planejamento e execução da divulgação do início da operação da Rota Mogiana.",
+    thumbnail: { ...rotaMogianaImage, crop: true },
+    links: [{ title: "Ver case", url: "#assessoria-de-imprensa" }],
+  },
+];
 
 const headingClass = "text-[28px] tracking-[-0.03em] font-[750] text-[#0F172A]";
 const pillClass = "inline-flex items-center rounded-full border border-[#D9DDE3] bg-white px-5 py-2.5 text-[11px] uppercase tracking-[0.08em] text-[#64748B] transition hover:border-[#FF4D00] hover:text-[#FF4D00]";
 
 function MaterialLink({ href, children, className = "text-[14px] font-medium text-[#FF4D00] hover:underline" }) {
+  const external = !href.startsWith("#");
+
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+    <a href={href} target={external ? "_blank" : undefined} rel={external ? "noopener noreferrer" : undefined} className={className}>
       {children}
     </a>
   );
@@ -279,8 +293,8 @@ function PressRelationsSection() {
             </div>
             <figure className="w-full max-w-[300px] md:justify-self-end">
               <Image
-                src="/portfolio/rota-mogiana-veja.webp"
-                alt="Vista aérea de um entroncamento rodoviário da Rota Mogiana"
+                src={rotaMogianaImage.src}
+                alt={rotaMogianaImage.alt}
                 width={768}
                 height={403}
                 className="h-auto w-full rounded-2xl border border-[#E7E8EA]"
@@ -332,7 +346,7 @@ function WorkCard({ item, featured = false }) {
             width={72}
             height={96}
             loading={featured ? "eager" : "lazy"}
-            className="h-24 w-[72px] shrink-0 rounded-md border border-[#E7E8EA] object-contain"
+            className={`h-24 w-[72px] shrink-0 rounded-md border border-[#E7E8EA] ${item.thumbnail.crop ? "object-cover" : "object-contain"}`}
           />
         )}
         <div className="min-w-0">
