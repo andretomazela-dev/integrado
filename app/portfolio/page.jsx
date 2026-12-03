@@ -275,7 +275,6 @@ function PressRelationsSection() {
               </p>
               <p className="mt-2 text-[14px] leading-relaxed text-[#475569]">
                 O trabalho em equipe teve repercussão na imprensa nacional e regional.
-                As matérias abaixo foram publicadas pelos veículos como resultado da divulgação.
               </p>
             </div>
             <figure className="w-full max-w-[300px] md:justify-self-end">
