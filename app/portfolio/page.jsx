@@ -19,7 +19,7 @@ const sections = [
     items: [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
-        featuredSummary: "Apuração e redação de matérias para cadernos e revistas especiais do Valor Econômico.",
+        featuredSummary: "Reportagem sobre o impacto dos riscos climáticos no mercado de resseguros.",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
         featured: true,
         year: "2026",
@@ -77,7 +77,8 @@ const sections = [
       {
         title: "Após COP31 sem acordo, ONGs cobram dinheiro para tirar compromissos climáticos do papel",
         featured: true,
-        featuredSummary: "Reportagem sobre a cobrança por financiamento climático após a COP31.",
+        featuredTitle: "COP31: ONGs cobram recursos para compromissos climáticos",
+        featuredSummary: "Cobertura das demandas da sociedade civil por financiamento climático.",
         edition: "Especial COP31",
         year: "2026",
         description: "Organizações da sociedade civil cobram financiamento para adaptação climática e acesso direto de povos indígenas aos fundos florestais.",
@@ -249,9 +250,9 @@ const featuredWorks = [
     items.filter((item) => item.featured).map((item) => ({ ...item, category: title }))
   ),
   {
-    title: "Rota Mogiana",
+    title: "Nova concessão da Rota Mogiana",
     category: "Assessoria de Imprensa",
-    featuredSummary: "Planejamento e execução da divulgação do início da operação da Rota Mogiana.",
+    featuredSummary: "Planejamento e execução da divulgação do início da operação.",
     thumbnail: { ...rotaMogianaImage, crop: true },
     links: [{ title: "Ver case", url: "#assessoria-de-imprensa" }],
   },
@@ -356,7 +357,7 @@ function WorkCard({ item, featured = false }) {
             </p>
           )}
           <h3 className="text-[18px] md:text-[20px] leading-[1.15] tracking-[-0.03em] font-[720] text-[#0F172A]">
-            {item.title}
+            {featured && item.featuredTitle ? item.featuredTitle : item.title}
           </h3>
           {item.description && !featured && (
             <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">{item.description}</p>
