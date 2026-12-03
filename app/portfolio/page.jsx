@@ -378,7 +378,7 @@ export default function PortfolioPage() {
               Reportagens, campanhas e <span className="whitespace-nowrap">projetos editoriais</span>
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-[1.9] text-[#475569]">
-              Uma seleção do meu trabalho em jornalismo, comunicação corporativa e <span className="whitespace-nowrap">edição de revistas.</span>
+              Uma seleção do meu trabalho em jornalismo, assessoria de imprensa, comunicação corporativa e <span className="whitespace-nowrap">edição de revistas.</span>
             </p>
             <div className="mt-6">
               <MaterialLink href={curriculo} className={pillClass}>Ver currículo (PDF)</MaterialLink>
