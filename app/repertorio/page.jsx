@@ -1,94 +1,65 @@
-"use client";
-
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+export const metadata = {
+  title: "Repertório — Da redação à estratégia corporativa | André Tomazela",
+  description:
+    "Conheça a trajetória de André Tomazela em jornalismo, comunicação corporativa e assessoria de imprensa, com reportagens selecionadas e depoimentos.",
+};
+
+const trajetoria = [
+  "Hospital São Camilo",
+  "Janssen Farmacêutica",
+  "Libbs",
+  "Hospital Nove de Julho",
+  "AACD",
+  "Novo Nordisk Brasil",
+  "SPI",
+  "Valor Econômico",
+];
 
 export default function RepertorioPage() {
   const trabalhos = [
     {
       categoria: "Valor Econômico",
       ano: "2026",
-      titulo: "Clima encarece prêmios e muda lógica do resseguro",
-      descricao:
-        "Com perdas anuais de R$ 60 bilhões, setor enfrenta lacuna de proteção de 91% e adota precificação dinâmica para conter riscos extremos.",
-      link: "https://valor.globo.com/publicacoes/especiais/seguros-e-resseguros/noticia/2026/04/23/clima-encarece-premios-e-muda-logica-do-resseguro.ghtml",
+      titulo: "Usinas reversíveis ganham espaço nos planos das geradoras",
+      link: "https://drive.google.com/file/d/1960xfzi92W0P4ldi1YHH6Lklo3C-vmAi/view?usp=drivesdk",
       id: "valor",
+      formato: "PDF",
     },
-
     {
-      categoria: "Valor Econômico",
-      ano: "2025",
-      titulo:
-        "Infraestrutura brasileira incorpora risco climático e redefine modelo de concessões e investimentos",
-      descricao:
-        "Após as enchentes no Rio Grande do Sul, governo e concessionárias ampliam recursos e exigências de resiliência.",
-      link: "https://valor.globo.com/publicacoes/especiais/revista-infraestrutura-e-logistica/noticia/2025/10/31/infraestrutura-brasileira-incorpora-risco-climatico-e-redefine-modelo-de-concessoes-e-investimentos.ghtml",
-      id: "infraestrutura",
+      categoria: "O Globo",
+      ano: "2026",
+      titulo: "Após COP31 sem acordo, ONGs cobram dinheiro para tirar compromissos climáticos do papel",
+      link: "https://oglobo.globo.com/mundo/clima-e-ciencia/noticia/2026/11/30/apos-cop31-sem-acordo-ongs-cobram-dinheiro-para-tirar-compromissos-climaticos-do-papel.ghtml",
+      id: "oglobo",
     },
-
     {
       categoria: "Gênero & Número",
       ano: "2025",
       titulo: "Idosos LGBTQIA+ são empurrados de volta para o armário",
-      descricao:
-        "Geração que inaugurou o orgulho LGBTQIA+ enfrenta preconceitos antigos dentro e fora da família e no próprio sistema de saúde.",
       link: "https://www.generonumero.media/reportagens/idosos-lgbtqia-empurrados-armario/",
       id: "genero",
-    },
-
-    {
-      categoria: "Valor Econômico",
-      ano: "2025",
-      titulo:
-        "Ritmo para cumprir meta de universalização do saneamento é insuficiente",
-      descricao:
-        "Mesmo com ampliação de investimentos e infraestrutura, país ainda avança lentamente e mantém desigualdades regionais.",
-      link: "https://valor.globo.com/publicacoes/especiais/saneamento/noticia/2025/03/31/ritmo-para-cumprir-meta-de-universalizacao-do-saneamento-e-insuficiente.ghtml",
-      id: "saneamento",
-    },
-
-    {
-      categoria: "O Globo",
-      ano: "2024",
-      titulo:
-        "Turismo é desafio futuro no combate às mudanças climáticas",
-      descricao:
-        "Mais de 50 países, incluindo o Brasil, assinaram compromisso para reduzir emissões do setor até 2025.",
-      link: "https://oglobo.globo.com/mundo/noticia/2024/12/04/turismo-e-desafio-futuro-no-combate-as-mudancas-climaticas.ghtml",
-      id: "oglobo",
-    },
-
-    {
-      categoria: "Valor Econômico",
-      ano: "2023",
-      titulo: "Caem os alertas de desmatamento na Amazônia",
-      descricao:
-        "Queda de 42,5% nos alertas reflete avanço da fiscalização ambiental e ações dos governos federal e estaduais.",
-      link: "https://valor.globo.com/publicacoes/especiais/revista-sustentabilidade/noticia/2023/08/31/caem-os-alertas-de-desmatamento-na-amazonia.ghtml",
-      id: "desmatamento",
     },
   ];
 
   const experiencias = [
     {
-      titulo: "Comunicação institucional",
-      texto:
-        "Atuação em posicionamento, conteúdo institucional e relacionamento com públicos estratégicos.",
+      titulo: "Assessoria de imprensa",
+      texto: "Planejamento de pautas, relacionamento com jornalistas e divulgação de projetos e iniciativas institucionais.",
     },
     {
-      titulo: "Jornalismo e conteúdo",
-      texto:
-        "Produção de reportagens e conteúdos sobre economia, clima e transformação social.",
+      titulo: "Comunicação corporativa",
+      texto: "Estratégia de comunicação, posicionamento institucional e campanhas para públicos estratégicos.",
     },
     {
-      titulo: "Estratégia e posicionamento",
-      texto:
-        "Estruturação de narrativas e direção de comunicação para marcas e profissionais.",
+      titulo: "Jornalismo",
+      texto: "Apuração, entrevistas e redação de reportagens para jornais, revistas e veículos digitais.",
     },
     {
-      titulo: "Comunicação digital",
-      texto:
-        "Experiência com redes sociais, newsletters, sites institucionais e conteúdo multiplataforma.",
+      titulo: "Conteúdo editorial e digital",
+      texto: "Redação, edição e adaptação de conteúdo para revistas, newsletters, sites e redes sociais.",
     },
   ];
 
@@ -119,194 +90,39 @@ export default function RepertorioPage() {
 
       <main className="bg-[#F7F7F5] text-[#0F172A]">
 
-        {/* HERO */}
-        <section className="container pt-16 pb-14 md:pt-20 md:pb-16">
-
-          <span className="text-[10px] uppercase tracking-[0.24em] text-[#FF4D00] font-semibold">
-            Repertório
-          </span>
-
-          <div className="mt-5 max-w-3xl">
-            <h1 className="text-[34px] md:text-[48px] leading-[1.02] tracking-[-0.05em] font-[750] text-[#0F172A]">
-              Reportagens e projetos em comunicação
-            </h1>
-
-            <p className="mt-7 max-w-2xl text-[17px] leading-[1.9] text-[#475569]">
-              Meu repertório reúne mais de 20 anos de experiência em
-              comunicação, entre empresas, agências e o trabalho como
-              repórter. Aqui, alguns trabalhos publicados e relatos de
-              pessoas com quem já trabalhei.
-            </p>
-          </div>
-
-          {/* FILTROS */}
-          <div className="mt-10 flex flex-wrap gap-3">
-            {[
-              { label: "Valor Econômico", id: "valor" },
-              { label: "Gênero & Número", id: "genero" },
-              { label: "O Globo", id: "oglobo" },
-            ].map((item) => (
-              <a
-                key={item.id}
-                href={`#${item.id}`}
-                className="
-                  inline-flex items-center
-                  rounded-full
-                  border border-[#D9DDE3]
-                  bg-white
-                  px-5 py-2.5
-                  text-[11px]
-                  uppercase
-                  tracking-[0.08em]
-                  text-[#64748B]
-                  transition
-                  hover:border-[#FF4D00]
-                  hover:text-[#FF4D00]
-                "
-              >
-                {item.label}
-              </a>
-            ))}
-          </div>
-
-        </section>
-
-        {/* PUBLICAÇÕES */}
-        <section className="border-t border-[#E7E8EA] py-20">
-
+        <section className="border-b border-[#E7E8EA] py-12 md:py-20" aria-labelledby="repertorio-titulo">
           <div className="container">
-
-            <div className="mb-10">
-              <h2 className="text-[28px] tracking-[-0.03em] font-[750] text-[#0F172A]">
-                Publicações
-              </h2>
-            </div>
-
-            <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
-
-              {trabalhos.map((item, index) => (
-
-                <article
-                  key={index}
-                  id={item.id}
-                  className="
-                    rounded-[28px]
-                    border border-[#E7E8EA]
-                    bg-white
-                    p-8
-                    transition
-                    hover:-translate-y-1
-                    hover:shadow-lg
-                  "
-                >
-
-                  <span className="text-[10px] uppercase tracking-[0.14em] text-[#64748B]">
-                    {item.categoria} • {item.ano}
-                  </span>
-
-                  <h3 className="mt-5 text-[18px] md:text-[20px] leading-[1.15] tracking-[-0.03em] font-[720] text-[#0F172A]">
-                    {item.titulo}
-                  </h3>
-
-                  <p className="mt-5 text-[15px] leading-[1.85] text-[#475569]">
-                    {item.descricao}
-                  </p>
-
-                  <a
-                    href={item.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-7 inline-flex items-center gap-2 text-[14px] font-medium text-[#FF4D00] hover:opacity-80"
-                  >
-                    Ler trabalho ↗
-                  </a>
-
-                </article>
-
-              ))}
-
-            </div>
-
-            <a
-              href="/portfolio"
-              className="mt-8 inline-flex items-center rounded-full border border-[#FFD7C2] bg-white px-5 py-2.5 text-[13px] font-medium text-[#FF4D00] transition hover:bg-[#FFF4EE]"
-            >
-              Ver portfólio completo
-            </a>
-
+            <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#BF4108]">Repertório</p>
+            <h1 id="repertorio-titulo" className="mt-5 max-w-3xl text-balance text-[30px] font-[750] leading-[1.02] tracking-[-0.05em] min-[360px]:text-[34px] md:text-[48px]">
+              Da redação à <span className="whitespace-nowrap">estratégia corporativa</span>
+            </h1>
           </div>
-
         </section>
 
         {/* EXPERIÊNCIA */}
-        <section className="bg-white py-20">
+        <section className="bg-white py-14 md:py-20">
 
           <div className="container">
 
             <div className="mb-10">
               <h2 className="text-[28px] tracking-[-0.03em] font-[750] text-[#0F172A]">
-                Experiência
+                Minha trajetória
               </h2>
             </div>
 
-            {/* CARDS */}
-            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-
-              {experiencias.map((item, index) => (
-
-                <div
-                  key={index}
-                  className="
-                    rounded-[28px]
-                    border border-[#E7E8EA]
-                    bg-[#FAFAF8]
-                    p-10
-                    min-h-[260px]
-                    transition
-                    hover:border-[#D6DADF]
-                  "
-                >
-
-                  <h3 className="text-[20px] leading-[1.25] tracking-[-0.03em] font-[700] text-[#0F172A]">
-                    {item.titulo}
-                  </h3>
-
-                  <p className="mt-5 text-[15px] leading-[1.9] text-[#64748B]">
-                    {item.texto}
-                  </p>
-
-                </div>
-
-              ))}
-
-            </div>
-
             {/* TRAJETÓRIA */}
-            <div className="mt-16 border-t border-[#E7E8EA] pt-10">
+            <div className="mb-12">
 
               <div className="max-w-3xl">
-                <p className="text-[11px] uppercase tracking-[0.16em] text-[#94A3B8]">
-                  Trajetória profissional
-                </p>
-
                 <p className="mt-4 text-[15px] leading-[1.9] text-[#475569]">
-                  Experiência construída ao longo dos anos em comunicação corporativa,
-                  saúde, indústria farmacêutica e jornalismo.
+                  Experiências em gestão da reputação institucional, assessoria de imprensa e reportagem.
                 </p>
               </div>
 
               {/* MOBILE */}
               <div className="mt-12 flex flex-col gap-8 md:hidden">
 
-                {[
-                  "Hospital São Camilo",
-                  "Janssen Farmacêutica",
-                  "Libbs",
-                  "Hospital Nove de Julho",
-                  "AACD",
-                  "Novo Nordisk Brasil",
-                  "Valor Econômico",
-                ].map((empresa, index, array) => (
+                {trajetoria.map((empresa, index, array) => (
 
                   <div
                     key={empresa}
@@ -320,14 +136,14 @@ export default function RepertorioPage() {
                     <div
                       className={`
                         relative z-10 mt-1 h-6 w-6 shrink-0 rounded-full border-[6px] border-white shadow-sm
-                        ${index === 6 ? "bg-[#FF4D00]" : "bg-[#0F172A]"}
+                        ${empresa === "Valor Econômico" ? "bg-[#FF4D00]" : "bg-[#0F172A]"}
                       `}
                     />
 
                     <span
                       className={`
                         text-[18px] leading-[1.55] tracking-[-0.02em]
-                        ${index === 6
+                        ${empresa === "Valor Econômico"
                           ? "font-semibold text-[#0F172A]"
                           : "text-[#334155]"}
                       `}
@@ -346,17 +162,9 @@ export default function RepertorioPage() {
 
                 <div className="absolute left-0 top-[12px] h-[3px] w-full bg-[#D9DDE3]" />
 
-                <div className="relative flex items-start justify-between gap-8 lg:gap-10">
+                <div className="relative flex items-start justify-between gap-4 lg:gap-6">
 
-                  {[
-                    "Hospital São Camilo",
-                    "Janssen Farmacêutica",
-                    "Libbs",
-                    "Hospital Nove de Julho",
-                    "AACD",
-                    "Novo Nordisk Brasil",
-                    "Valor Econômico",
-                  ].map((empresa, index) => (
+                  {trajetoria.map((empresa) => (
 
                     <div
                       key={empresa}
@@ -366,7 +174,7 @@ export default function RepertorioPage() {
                       <div
                         className={`
                           relative z-10 h-6 w-6 rounded-full border-[6px] border-white shadow-sm
-                          ${index === 6 ? "bg-[#FF4D00]" : "bg-[#0F172A]"}
+                          ${empresa === "Valor Econômico" ? "bg-[#FF4D00]" : "bg-[#0F172A]"}
                         `}
                       />
 
@@ -376,7 +184,7 @@ export default function RepertorioPage() {
                           text-[15px]
                           leading-[1.5]
                           tracking-[-0.01em]
-                          ${index === 6
+                          ${empresa === "Valor Econômico"
                             ? "font-semibold text-[#0F172A]"
                             : "text-[#334155]"}
                         `}
@@ -394,8 +202,62 @@ export default function RepertorioPage() {
 
             </div>
 
+            {/* CARDS */}
+            <h2 className="mb-5 text-[20px] font-semibold tracking-[-0.02em]">Áreas de atuação</h2>
+            <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+
+              {experiencias.map((item, index) => (
+
+                <div
+                  key={index}
+                  className="
+                    rounded-[28px]
+                    border border-[#E7E8EA]
+                    bg-[#FAFAF8]
+                    p-6
+                    motion-safe:transition-[transform,box-shadow,border-color]
+                    motion-safe:duration-200
+                    motion-safe:hover:-translate-y-1
+                    hover:border-[#FFD7C2]
+                    hover:shadow-[0_10px_26px_rgba(255,77,0,0.12)]
+                  "
+                >
+
+                  <h3 className="text-[20px] leading-[1.25] tracking-[-0.03em] font-[700] text-[#0F172A]">
+                    {item.titulo}
+                  </h3>
+
+                  <p className="mt-5 text-[15px] leading-[1.9] text-[#64748B]">
+                    {item.texto}
+                  </p>
+
+                </div>
+
+              ))}
+
+            </div>
+
           </div>
 
+        </section>
+
+        <section aria-labelledby="publicacoes-titulo" className="border-b border-[#E7E8EA] py-14 md:py-20">
+          <div className="container">
+            <h2 id="publicacoes-titulo" className="text-[28px] font-[750] tracking-[-0.03em]">Reportagens selecionadas</h2>
+            <ul className="mt-6 max-w-4xl divide-y divide-[#E7E8EA] border-y border-[#E7E8EA]">
+              {trabalhos.map(({ id, categoria, ano, titulo, link, formato }) => (
+                <li key={id} id={id} className="grid scroll-mt-24 gap-2 py-5 sm:grid-cols-[11rem_1fr] sm:items-baseline">
+                  <span className="text-[12px] font-medium text-[#475569]">{categoria} · {ano}</span>
+                  <a href={link} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#0F172A] underline decoration-[#CBD5E1] underline-offset-4 transition hover:text-[#BF4108]">
+                    {titulo}{formato && <span className="ml-2 whitespace-nowrap text-[12px] font-normal text-[#475569]">({formato})</span>}
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a href="/portfolio" className="mt-7 inline-flex rounded-full border border-[#FFD7C2] bg-white px-5 py-2.5 text-[13px] font-medium text-[#BF4108] transition hover:bg-[#FFF4EE]">
+              Ver portfólio completo
+            </a>
+          </div>
         </section>
 
         {/* DEPOIMENTOS */}
