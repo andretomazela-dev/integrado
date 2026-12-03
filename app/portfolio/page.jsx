@@ -390,7 +390,7 @@ export default function PortfolioPage() {
           </span>
           <div className="mt-5 max-w-3xl">
             <h1 className="text-balance text-[34px] md:text-[48px] leading-[1.02] tracking-[-0.05em] font-[750] text-[#0F172A]">
-              Jornalismo e <span className="whitespace-nowrap">comunicação corporativa</span>
+              Jornalismo e comunicação corporativa
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-[1.9] text-[#475569]">
               Reportagens especiais, relacionamento com a imprensa, campanhas e <span className="whitespace-nowrap">edição de revistas.</span>
