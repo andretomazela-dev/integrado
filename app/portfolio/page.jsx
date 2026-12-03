@@ -390,10 +390,10 @@ export default function PortfolioPage() {
           </span>
           <div className="mt-5 max-w-3xl">
             <h1 className="text-balance text-[34px] md:text-[48px] leading-[1.02] tracking-[-0.05em] font-[750] text-[#0F172A]">
-              Reportagens, campanhas e <span className="whitespace-nowrap">projetos editoriais</span>
+              Jornalismo e <span className="whitespace-nowrap">comunicação corporativa</span>
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-[1.9] text-[#475569]">
-              Uma seleção do meu trabalho em jornalismo, assessoria de imprensa, comunicação corporativa e <span className="whitespace-nowrap">edição de revistas.</span>
+              Reportagens especiais, relacionamento com a imprensa, campanhas e <span className="whitespace-nowrap">edição de revistas.</span>
             </p>
             <div className="mt-6">
               <MaterialLink href={curriculo} className={pillClass}>Ver currículo (PDF)</MaterialLink>
