@@ -221,6 +221,26 @@ const sections = [
   }
 ];
 
+const nationalCoverage = [
+  {
+    outlet: "Estadão",
+    title: "Concessão da Rota Mogiana começa a operar neste domingo",
+    url: "https://www.estadao.com.br/politica/coluna-do-estadao/concessao-da-rota-mogiana-comeca-a-operar-neste-domingo/",
+  },
+  {
+    outlet: "Veja",
+    title: "Ciclovias, passarelas e novas obras: Rota Mogiana passa à iniciativa privada com pacote de melhorias",
+    url: "https://veja.abril.com.br/brasil/ciclovias-passarelas-e-novas-obras-rota-mogiana-passa-a-iniciativa-privada-com-pacote-de-melhorias/",
+  },
+];
+
+const regionalCoverage = [
+  { outlet: "Jovem Pan News Campinas", url: "https://jovempannewscampinas.com.br/noticias/cidades/rota-mogiana-assume-rodovias-da-regiao-com-previsao-de-r-94-bilhoes-em-investimentos.html" },
+  { outlet: "Hora Campinas", url: "https://horacampinas.com.br/nova-concessionaria-assume-em-novembro-gestao-de-rodovias-da-rota-mogiana/" },
+  { outlet: "Portal ON", url: "https://portalon.com.br/holambra/rota-mogiana-comeca-a-operar-neste-domingo-1o-e-preve-ciclovia-na-sp-107-em-holambra/" },
+  { outlet: "SB Notícias", url: "https://sbnoticias.com.br/noticia/Rota-Mogiana-nova-concessionaria-comeca-a-operar-domingo-com-investimento-de-R-94-bilhoes-em-rodovias-do-interior-de-SP/232636" },
+];
+
 const featuredWorks = sections.flatMap(({ title, items }) =>
   items.filter((item) => item.featured).map((item) => ({ ...item, category: title === "Revistas" ? undefined : title }))
 );
@@ -233,6 +253,69 @@ function MaterialLink({ href, children, className = "text-[14px] font-medium tex
     <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
       {children}
     </a>
+  );
+}
+
+function PressRelationsSection() {
+  return (
+    <section id="assessoria-de-imprensa" aria-labelledby="assessoria-de-imprensa-titulo" className="scroll-mt-24 border-t border-[#E7E8EA] py-14 md:py-20">
+      <div className="container">
+        <h2 id="assessoria-de-imprensa-titulo" className={headingClass}>Assessoria de Imprensa</h2>
+        <article aria-labelledby="rota-mogiana-titulo" className="mt-10 rounded-[28px] border border-[#E7E8EA] bg-white p-6 sm:p-8">
+          <div className="grid items-start gap-8 lg:grid-cols-2">
+            <div>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748B]">
+                Comunicação pública e assessoria de imprensa
+              </p>
+              <h3 id="rota-mogiana-titulo" className="mt-3 text-[26px] leading-tight tracking-[-0.03em] font-[750] text-[#0F172A]">Rota Mogiana</h3>
+              <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">
+                Participei de todas as fases da divulgação do início da operação da Rota Mogiana,
+                do planejamento à execução da estratégia. O projeto foi realizado pela FSB Comunicação
+                para a Secretaria de Parcerias em Investimentos do Estado de São Paulo.
+              </p>
+              <p className="mt-3 text-[15px] leading-[1.85] text-[#475569]">
+                O trabalho em equipe teve repercussão na imprensa nacional e regional.
+                As matérias abaixo foram publicadas pelos veículos como resultado da divulgação.
+              </p>
+            </div>
+            <figure>
+              <Image
+                src="/portfolio/rota-mogiana-veja.webp"
+                alt="Vista aérea de um entroncamento rodoviário da Rota Mogiana"
+                width={768}
+                height={403}
+                className="h-auto w-full rounded-2xl border border-[#E7E8EA]"
+              />
+              <figcaption className="mt-2 text-[12px] text-[#64748B]">Governo de SP/Divulgação, via Veja.</figcaption>
+            </figure>
+          </div>
+
+          <h4 className="mt-8 text-[16px] font-semibold text-[#0F172A]">Imprensa nacional</h4>
+          <ul className="mt-3 grid gap-4 sm:grid-cols-2">
+            {nationalCoverage.map(({ outlet, title, url }) => (
+              <li key={outlet}>
+                <MaterialLink
+                  href={url}
+                  className="group flex h-full flex-col rounded-2xl border border-[#E7E8EA] bg-[#F7F7F5] p-5 transition hover:border-[#FF4D00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF4D00]"
+                >
+                  <span className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#BF4108]">{outlet}</span>
+                  <span className="mt-2 text-[15px] font-semibold leading-snug text-[#0F172A] group-hover:underline">{title}</span>
+                </MaterialLink>
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-7 border-t border-[#E7E8EA] pt-5">
+            <h4 className="text-[16px] font-semibold text-[#0F172A]">Imprensa regional</h4>
+            <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+              {regionalCoverage.map(({ outlet, url }) => (
+                <li key={outlet}><MaterialLink href={url}>{outlet}</MaterialLink></li>
+              ))}
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
   );
 }
 
@@ -313,12 +396,15 @@ export default function PortfolioPage() {
           </div>
 
           <nav aria-label="Seções do portfólio" className="mt-10 flex flex-wrap gap-3">
+            <a href="#assessoria-de-imprensa" className={pillClass}>Assessoria de Imprensa</a>
             {sections.map(({ id, title }) => (
               <a key={id} href={`#${id}`} className={pillClass}>{title}</a>
             ))}
             <a href="#curriculo-e-acervo" className={pillClass}>Currículo e acervo</a>
           </nav>
         </section>
+
+        <PressRelationsSection />
 
         {sections.map(({ id, title, items, archive }) => (
           <section key={id} id={id} aria-labelledby={`${id}-titulo`} className="scroll-mt-24 border-t border-[#E7E8EA] py-14 md:py-20">
