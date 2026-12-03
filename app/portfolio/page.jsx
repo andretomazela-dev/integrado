@@ -261,24 +261,24 @@ function PressRelationsSection() {
     <section id="assessoria-de-imprensa" aria-labelledby="assessoria-de-imprensa-titulo" className="scroll-mt-24 border-t border-[#E7E8EA] py-14 md:py-20">
       <div className="container">
         <h2 id="assessoria-de-imprensa-titulo" className={headingClass}>Assessoria de Imprensa</h2>
-        <article aria-labelledby="rota-mogiana-titulo" className="mt-10 rounded-[28px] border border-[#E7E8EA] bg-white p-6 sm:p-8">
-          <div className="grid items-start gap-8 lg:grid-cols-2">
+        <article aria-labelledby="rota-mogiana-titulo" className="mt-7 rounded-[28px] border border-[#E7E8EA] bg-white p-6 sm:p-8">
+          <div className="grid items-start gap-5 md:grid-cols-[minmax(0,1fr)_minmax(0,300px)] md:gap-8">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#64748B]">
                 Comunicação pública e assessoria de imprensa
               </p>
-              <h3 id="rota-mogiana-titulo" className="mt-3 text-[26px] leading-tight tracking-[-0.03em] font-[750] text-[#0F172A]">Rota Mogiana</h3>
-              <p className="mt-4 text-[15px] leading-[1.85] text-[#475569]">
+              <h3 id="rota-mogiana-titulo" className="mt-2 text-[20px] leading-tight tracking-[-0.03em] font-[750] text-[#0F172A]">Rota Mogiana</h3>
+              <p className="mt-3 text-[14px] leading-relaxed text-[#475569]">
                 Participei de todas as fases da divulgação do início da operação da Rota Mogiana,
                 do planejamento à execução da estratégia. O projeto foi realizado pela FSB Comunicação
                 para a Secretaria de Parcerias em Investimentos do Estado de São Paulo.
               </p>
-              <p className="mt-3 text-[15px] leading-[1.85] text-[#475569]">
+              <p className="mt-2 text-[14px] leading-relaxed text-[#475569]">
                 O trabalho em equipe teve repercussão na imprensa nacional e regional.
                 As matérias abaixo foram publicadas pelos veículos como resultado da divulgação.
               </p>
             </div>
-            <figure>
+            <figure className="w-full max-w-[300px] md:justify-self-end">
               <Image
                 src="/portfolio/rota-mogiana-veja.webp"
                 alt="Vista aérea de um entroncamento rodoviário da Rota Mogiana"
@@ -290,13 +290,13 @@ function PressRelationsSection() {
             </figure>
           </div>
 
-          <h4 className="mt-8 text-[16px] font-semibold text-[#0F172A]">Imprensa nacional</h4>
+          <h4 className="mt-6 text-[16px] font-semibold text-[#0F172A]">Imprensa nacional</h4>
           <ul className="mt-3 grid gap-4 sm:grid-cols-2">
             {nationalCoverage.map(({ outlet, title, url }) => (
               <li key={outlet}>
                 <MaterialLink
                   href={url}
-                  className="group flex h-full flex-col rounded-2xl border border-[#E7E8EA] bg-[#F7F7F5] p-5 transition hover:border-[#FF4D00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF4D00]"
+                  className="group flex h-full flex-col rounded-2xl border border-[#E7E8EA] bg-[#F7F7F5] p-4 transition hover:border-[#FF4D00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF4D00]"
                 >
                   <span className="text-[12px] font-semibold uppercase tracking-[0.12em] text-[#BF4108]">{outlet}</span>
                   <span className="mt-2 text-[15px] font-semibold leading-snug text-[#0F172A] group-hover:underline">{title}</span>
@@ -305,7 +305,7 @@ function PressRelationsSection() {
             ))}
           </ul>
 
-          <div className="mt-7 border-t border-[#E7E8EA] pt-5">
+          <div className="mt-5 border-t border-[#E7E8EA] pt-4">
             <h4 className="text-[16px] font-semibold text-[#0F172A]">Imprensa regional</h4>
             <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
               {regionalCoverage.map(({ outlet, url }) => (
