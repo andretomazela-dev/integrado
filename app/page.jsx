@@ -236,18 +236,15 @@ export default function Home() {
 
       <div className="text-gray-700 space-y-5 leading-relaxed">
         <p>
-          Construí minha trajetória ao longo de 20 anos na comunicação corporativa, 
-          atuando na linha de frente de setores complexos como Saúde, Indústria Farmacêutica e Terceiro Setor.
+          Sou jornalista e consultor de comunicação. Ao longo de 20 anos, trabalhei na imprensa e em comunicação corporativa, com passagens por hospitais, farmacêuticas e organizações do terceiro setor.
         </p>
 
         <p>
-          Como jornalista e consultor, utilizo o rigor da apuração para transformar 
-          informações densas em narrativas claras, estratégicas e com autoridade.
+          Desenvolvo estratégias de comunicação e projetos editoriais para empresas, organizações e lideranças.
         </p>
 
         <p>
-          Acredito que estratégia sem verdade é apenas ruído. Por isso, meu trabalho é ajudar marcas e lideranças 
-          a construírem posicionamentos que informam, influenciam e sustentam reputação no longo prazo.
+          Como repórter colaborador do <em>Valor Econômico</em>, escrevo sobre temas como emergência climática e transição energética e seus desdobramentos para empresas e para a sociedade.
         </p>
       </div>
 
