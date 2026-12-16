@@ -18,6 +18,19 @@ const sections = [
     title: "Valor Econômico",
     items: [
       {
+        title: "Jovens cientistas testam novos usos para a biodiversidade",
+        edition: "Negócios Sustentáveis",
+        year: "2026",
+        description: "Pesquisadores brasileiros estudam novos usos para plantas, frutos e microalgas e aproximam a pesquisa da produção local.",
+        thumbnail: { src: "/portfolio/jovens-cientistas.jpg", alt: "Dâmarys Brito de Farias em laboratório" },
+        links: [
+          {
+            title: "Ler reportagem",
+            url: "https://valor.globo.com/publicacoes/especiais/negocios-sustentaveis/noticia/2026/12/07/jovens-cientistas-testam-novos-usos-para-a-biodiversidade.ghtml"
+          }
+        ]
+      },
+      {
         title: "Clima encarece prêmios e muda lógica do resseguro",
         featuredSummary: "Reportagem sobre o impacto dos riscos climáticos no mercado de resseguros.",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
