@@ -19,6 +19,8 @@ const sections = [
     items: [
       {
         title: "Jovens cientistas testam novos usos para a biodiversidade",
+        featured: true,
+        featuredSummary: "Apuração e redação sobre pesquisas em bioeconomia no Brasil.",
         edition: "Negócios Sustentáveis",
         year: "2026",
         description: "Pesquisadores brasileiros estudam novos usos para plantas, frutos e microalgas e aproximam a pesquisa da produção local.",
@@ -27,14 +29,16 @@ const sections = [
           {
             title: "Ler reportagem",
             url: "https://valor.globo.com/publicacoes/especiais/negocios-sustentaveis/noticia/2026/12/07/jovens-cientistas-testam-novos-usos-para-a-biodiversidade.ghtml"
+          },
+          {
+            title: "Ver edição impressa",
+            url: "/portfolio/jovens-cientistas-valor.pdf"
           }
         ]
       },
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
-        featuredSummary: "Reportagem sobre o impacto dos riscos climáticos no mercado de resseguros.",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
-        featured: true,
         year: "2026",
         description: "Com perdas anuais de R$ 60 bilhões, setor enfrenta lacuna de proteção de 91% e adota precificação dinâmica para conter riscos extremos.",
         links: [
