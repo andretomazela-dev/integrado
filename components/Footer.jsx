@@ -93,13 +93,6 @@ export default function Footer() {
               </Link>
 
               <Link
-                href="/lab"
-                className="text-white/80 hover:text-[#FF4D00] transition"
-              >
-                LAB
-              </Link>
-
-              <Link
                 href="/repertorio"
                 className="text-white/80 hover:text-[#FF4D00] transition"
               >

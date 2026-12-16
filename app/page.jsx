@@ -4,7 +4,82 @@ import Link from "next/link";
 import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { labPosts } from "@/content/lab-posts";
+
+const servicos = [
+  {
+    "titulo": "Posicionamento e narrativa de marca",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <circle cx="12" cy="12" r="8"></circle>
+      <circle cx="12" cy="12" r="3"></circle>
+      <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+      </svg>
+    ),
+    "descricao": "Definição de uma voz única e coerente. Ajudo a marca a encontrar seu lugar no mercado sem recorrer a fórmulas prontas ou clichês de setor."
+  },
+  {
+    "titulo": "Relações com a imprensa",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M3 11v2a4 4 0 0 0 4 4h1"></path>
+      <path d="M21 8v8"></path>
+      <path d="M7 15v-6"></path>
+      <path d="M21 8l-13 4"></path>
+      <path d="M21 16l-13-4"></path>
+      </svg>
+    ),
+    "descricao": "Curadoria de pautas e gestão de relacionamentos. O foco não é apenas o volume de menções, mas a construção de uma reputação sólida junto a formadores de opinião."
+  },
+  {
+    "titulo": "Conselho e reputação",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"></path>
+      <path d="M12 8l1.2 2.4 2.6.4-1.9 1.9.5 2.7L12 14.5 9.6 15.4l.5-2.7-1.9-1.9 2.6-.4L12 8Z"></path>
+      </svg>
+    ),
+    "descricao": "Acompanhamento estratégico para lideranças. Um olhar externo e experiente para antecipar crises e proteger o valor institucional da organização."
+  },
+  {
+    "titulo": "Presença digital",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1-4-4h10a4 4 0 0 1 4 4z"></path>
+      </svg>
+    ),
+    "descricao": "Estratégias de presença digital que privilegiam a qualidade da interação e a autoridade do discurso em vez do volume vazio de postagens."
+  },
+  {
+    "titulo": "Comunicação interna e cultura",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+      <circle cx="9" cy="7" r="4"></circle>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+      </svg>
+    ),
+    "descricao": "Alinhamento entre o discurso externo e a prática interna. Narrativas que engajam equipes e consolidam a identidade da empresa de dentro para fora."
+  },
+  {
+    "titulo": "Criação de conteúdo",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3l1.5 3.5L17 8l-3.5 1.5L12 13l-1.5-3.5L7 8l3.5-1.5L12 3Z"></path>
+      <path d="M19 14l.8 1.8L22 16l-1.8.8L19 19l-.8-2.2L16 16l2.2-.2L19 14Z"></path>
+      </svg>
+    ),
+    "descricao": "Produção de material com rigor e ponto de vista, de artigos de opinião a relatórios anuais, desenhados para reforçar a credibilidade da marca."
+  }
+];
+
+const cartoesServicos = servicos.map(({ titulo, descricao, icone }) => (
+  <li key={titulo} className="group rounded-2xl border border-gray-200 bg-white p-6 hover:shadow-xl motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:-translate-y-1">
+    <div className="mb-3 w-fit text-brand motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-110">{icone}</div>
+    <h3 className="text-lg font-semibold text-[#0F172A]">{titulo}</h3>
+    <p className="mt-2 max-w-prose text-[15px] leading-relaxed text-gray-700">{descricao}</p>
+  </li>
+));
 
 export default function Home() {
   const [sent, setSent] = useState(false);
@@ -64,312 +139,73 @@ export default function Home() {
 
   const inputCls =
     "w-full rounded-xl border border-gray-300 bg-white text-gray-900 placeholder-gray-400 " +
-    "px-4 py-3 focus:outline-none focus:ring-2 focus:ring-orange-500/60 focus:border-orange-500";
+    "px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand/60 focus:border-brand";
 
-  
-// Post mais recente do LAB (ordem por data desc)
-const latestLabPost = Array.isArray(labPosts)
-  ? [...labPosts].sort((a, b) => new Date(b.date) - new Date(a.date))[0]
-  : null;
-return (
+
+  return (
     <div>
       <Header />
 
-      {/* HERO */}
-      <section
-  id="home"
-  className="container pt-14 pb-6 md:pt-20 md:pb-8 grid md:grid-cols-2 gap-10 items-center scroll-mt-28"
->
-  <div className="animate-[fadeUp_.7s_ease-out]">
-    <h1 className="text-3xl md:text-5xl font-extrabold leading-tight">
-      Comunicação estratégica para quem gera impacto real.
-    </h1>
-
-    <p className="mt-4 text-lg text-gray-700">
-      Desenvolvo estratégias e narrativas para marcas e lideranças
-      que buscam relevância, não apenas visibilidade. Com método e verdade.
-    </p>
-
-    <p className="mt-3 text-sm text-gray-600">
-      André Tomazela · jornalista e consultor em comunicação estratégica
-    </p>
-
-    <div className="mt-6 flex flex-wrap gap-3">
-      <a
-        href="#servicos"
-        onClick={(e) => {
-          e.preventDefault();
-          scrollToId("#servicos");
-        }}
-        className="btn btn-primary"
-      >
-        Como eu trabalho
-      </a>
-
-      <Link
-        href="/manifesto"
-        className="btn btn-outline"
-        aria-label="Leia nosso manifesto"
-      >
-        O manifesto
-      </Link>
-    </div>
-
-    <p className="mt-6 text-sm text-gray-600">
-      São Paulo • Brasil •{" "}
-      <a className="underline" href="mailto:andre@andretomazela.com.br">
-        andre@andretomazela.com.br
-      </a>
-    </p>
-  </div>
-
-  <div className="rounded-2xl shadow-card overflow-hidden bg-white flex items-center justify-center p-6 animate-[fadeUp_.9s_ease-out]">
-    <img
-      src="/Ilustracao_estrategia_comunicacao.png"
-      alt="Estratégia de comunicação"
-      className="w-full h-auto object-contain max-h-[420px]"
-      loading="lazy"
-    />
-  </div>
-</section>
-     {/* SERVIÇOS */}
-<section id="servicos" className="bg-gray-50 pt-8 pb-14 md:pt-10 md:pb-16 scroll-mt-28">
-  <div className="container">
-
-    {/* BLOCO DESTACADO – SISTEMA DE POSICIONAMENTO */}
-  <div className="bg-gray-100 rounded-2xl p-8 md:p-10 mb-8 shadow-sm border border-gray-200 grid md:grid-cols-2 gap-8 items-center transition-all duration-300 hover:shadow-lg">
-
-  {/* TEXTO */}
-  <div>
-    <span className="text-xs uppercase tracking-wide text-gray-500">
-      Comece por aqui
-    </span>
-
-    <h2 className="text-2xl md:text-3xl font-bold mt-2 leading-tight">
-      Sistema de Posicionamento Estratégico
-    </h2>
-
-    <p className="mt-4 text-gray-700 max-w-xl">
-      Transformo o que sua empresa faz em uma comunicação clara, consistente e aplicável.
-    </p>
-
-    <Link
-      href="/sistema-de-posicionamento-estrategico"
-      className="inline-block mt-6 bg-[#FF4D00] text-white px-6 py-3 rounded-xl text-sm font-medium hover:opacity-90 transition"
-    >
-      Ver como funciona
-    </Link>
-  </div>
-
-  {/* IMAGEM */}
-  <div className="hidden md:flex justify-end">
-    <div className="relative w-full max-w-[420px] h-[240px] rounded-2xl overflow-hidden shadow-md">
-      <Image
-        src="/hero-posicionamento.png"
-        alt="Clareza e direção estratégica"
-        fill
-        className="object-cover"
-      />
-    </div>
-  </div>
-
-</div>
-
-    {/* TÍTULO CORRETO (FORA DO BLOCO) */}
-    <h2 className="text-2xl md:text-3xl font-bold">
-      O que posso fazer por você
-    </h2>
-
-    <p className="mt-2 text-gray-600 max-w-prose">
-      Serviços desenhados para marcas que buscam relevância 
-      em um cenário de excesso de ruído. O objetivo é transformar 
-      propósito em autoridade e presença institucional consistente.
-    </p>
-
-    <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {/* 1 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <circle cx="12" cy="12" r="8"></circle>
-                  <circle cx="12" cy="12" r="3"></circle>
-                  <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Posicionamento e narrativa de marca</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Definição de uma voz única e coerente. Ajudo a marca a encontrar 
-                seu lugar no mercado sem recorrer a fórmulas prontas ou clichês de setor.
-              </p>
+      <section id="home" className="border-b border-gray-200 bg-[#F7F7F5] py-10 md:py-16">
+        <div className="container">
+          <div className="max-w-4xl">
+            <h1 className="text-balance text-[34px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0F172A] sm:text-[48px] lg:text-[62px]">
+              Comunicação estratégica para quem gera impacto real.
+            </h1>
+            <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-relaxed text-gray-700 md:text-[20px]">
+              Desenvolvo estratégias e narrativas para marcas e lideranças
+              que buscam relevância, não apenas visibilidade. Com método e verdade.
+            </p>
+            <p className="mt-4 text-sm text-gray-600">
+              André Tomazela · jornalista e consultor em comunicação estratégica
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <a href="#servicos" className="btn btn-primary min-h-11">Como eu trabalho</a>
+              <Link href="/manifesto" className="btn btn-outline min-h-11 bg-white">O manifesto</Link>
             </div>
-
-            {/* 2 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M3 11v2a4 4 0 0 0 4 4h1"></path>
-                  <path d="M21 8v8"></path>
-                  <path d="M7 15v-6"></path>
-                  <path d="M21 8l-13 4"></path>
-                  <path d="M21 16l-13-4"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Relações com a imprensa</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Curadoria de pautas e gestão de relacionamentos. 
-                O foco não é apenas o volume de menções, mas a construção 
-                de uma reputação sólida junto a formadores de opinião.
-              </p>
-            </div>
-
-            {/* 3 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"></path>
-                  <path d="M12 8l1.2 2.4 2.6.4-1.9 1.9.5 2.7L12 14.5 9.6 15.4l.5-2.7-1.9-1.9 2.6-.4L12 8Z"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Conselho e reputação</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Acompanhamento estratégico para lideranças. 
-                Um olhar externo e experiente para antecipar crises e 
-                proteger o valor institucional da organização.
-              </p>
-            </div>
-
-            {/* 4 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1-4-4h10a4 4 0 0 1 4 4z"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Presença digital</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Estratégias de presença digital que privilegiam a qualidade da interação e 
-                a autoridade do discurso em vez do volume vazio de postagens.
-              </p>
-            </div>
-
-            {/* 5 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Comunicação interna e cultura</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Alinhamento entre o discurso externo e a prática interna. 
-                Narrativas que engajam equipes e consolidam 
-                a identidade da empresa de dentro para fora.
-              </p>
-            </div>
-
-            {/* 6 */}
-            <div className="card group transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-3 text-orange-600 transition-all duration-300 group-hover:scale-110">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 3l1.5 3.5L17 8l-3.5 1.5L12 13l-1.5-3.5L7 8l3.5-1.5L12 3Z"></path>
-                  <path d="M19 14l.8 1.8L22 16l-1.8.8L19 19l-.8-2.2L16 16l2.2-.2L19 14Z"></path>
-                </svg>
-              </div>
-              <h3 className="font-semibold">Criação de conteúdo</h3>
-              <p className="text-sm text-gray-600 mt-2">
-                Produção de material com rigor e ponto de vista, de artigos de opinião 
-                a relatórios anuais, desenhados para reforçar a credibilidade da marca.
-              </p>
-            </div>
-                                
-           {/* 7 — CTA invertido */}
-<div
-  className="
-    xl:col-start-3
-    rounded-2xl
-    border border-[#FF4D00]
-    bg-[#FF4D00]
-    p-7
-    text-white
-    transition
-    hover:-translate-y-1 hover:shadow-xl
-    flex flex-col justify-between
-  "
->
-  <div>
-    <h3 className="text-[18px] leading-[1.25] tracking-[-0.02em] font-semibold">
-      Precisa de algo mais específico?
-    </h3>
-
-    <p className="mt-4 text-[14px] leading-[1.8] text-white/90 max-w-[32ch]">
-      Projetos editoriais, comunicação institucional
-      e estratégias sob medida para marcas,
-      lideranças e projetos.
-    </p>
-  </div>
-
-  <button
-    type="button"
-    onClick={() => scrollToId("#contato")}
-    className="
-      mt-6
-      inline-flex items-center gap-2
-      text-[14px]
-      font-medium
-      text-white
-      hover:opacity-80
-      transition
-    "
-  >
-    Vamos conversar →
-  </button>
-</div>
+            <p className="mt-5 text-sm text-gray-600">
+              São Paulo • Brasil •{" "}
+              <a className="underline" href="mailto:andre@andretomazela.com.br">andre@andretomazela.com.br</a>
+            </p>
           </div>
-
-       </div>
+        </div>
       </section>
 
-{/* Destaque do LAB (post mais recente) */}
-{latestLabPost ? (
-  <section className="bg-[#FFF4EF] pt-20 pb-28">
-    <div className="container grid md:grid-cols-2 gap-10 items-center">
-      <div className="order-2 md:order-1">
-        <h2 className="text-2xl md:text-3xl font-semibold mb-4 text-gray-900">
-          LAB
-        </h2>
-        <p className="text-gray-600 mb-6 text-lg md:text-base">
-        Ideias e visão crítica sobre comunicação e sociedade.
-        </p>
-        <h3 className="text-xl font-semibold mb-2">
-          {latestLabPost.title}
-        </h3>
-        {latestLabPost.excerpt ? (
-          <p className="text-gray-700 mb-6">{latestLabPost.excerpt}</p>
-        ) : null}
-        <a
-          href={`/lab/${latestLabPost.slug}`}
-          className="inline-block bg-[#FF4D00] text-white px-6 py-3 rounded-2xl font-medium hover:opacity-90 transition"
-          aria-label="Ler mais no LAB"
-        >
-          Acessar o LAB →
-        </a>
-      </div>
+      <section id="servicos" aria-labelledby="servicos-titulo" className="scroll-mt-28 py-12 md:py-16">
+        <div className="container">
+          <section aria-labelledby="como-trabalho-titulo" className="mb-10 rounded-2xl border border-gray-200 bg-[#FAFAF8] p-6 md:p-8">
+            <p className="text-xs uppercase tracking-wide text-gray-500">Comece por aqui</p>
+            <h2 id="como-trabalho-titulo" className="mt-2 text-xl font-semibold tracking-tight text-[#0F172A] md:text-2xl">Sistema de Posicionamento Estratégico</h2>
+            <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-gray-700">
+              Transformo o que sua empresa faz em uma comunicação clara, consistente e aplicável.
+            </p>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Link href="/sistema-de-posicionamento-estrategico" className="btn btn-primary min-h-11">Ver como funciona</Link>
+              <Link href="/repertorio" className="btn btn-outline min-h-11 bg-white">Ver repertório</Link>
+            </div>
+          </section>
 
-      <div className="order-1 md:order-2">
-        <img
-          src={latestLabPost.cover}
-          alt={latestLabPost.title}
-          className="rounded-2xl shadow-lg object-cover w-full h-72 transition-transform duration-300 hover:scale-[1.02]"
-          loading="lazy"
-        />
-      </div>
-    </div>
-  </section>
-) : null}
-
+          <h2 id="servicos-titulo" className="text-2xl font-bold tracking-tight text-[#0F172A] md:text-3xl">O que posso fazer por você</h2>
+          <p className="mt-2 text-gray-600 max-w-prose">
+            Serviços desenhados para marcas que buscam relevância em um cenário de excesso de ruído.
+            O objetivo é transformar propósito em autoridade e presença institucional consistente.
+          </p>
+          <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {cartoesServicos}
+            <li className="flex flex-col items-start gap-4 rounded-2xl bg-brand p-6 text-white lg:col-start-3">
+              <div>
+                <h3 className="text-lg font-semibold">Precisa de algo mais específico?</h3>
+                <p className="mt-2 max-w-prose text-[15px] leading-relaxed">
+                  Projetos editoriais, comunicação institucional e estratégias sob medida para marcas, lideranças e projetos.
+                </p>
+              </div>
+              <a href="#contato" className="btn btn-outline mt-auto min-h-11 border-white font-medium text-white hover:bg-white/10">
+                Vamos conversar
+              </a>
+              </li>
+          </ul>
+        </div>
+      </section>
 
    {/* SOBRE */}
 <section id="sobre" className="py-14 md:py-16 bg-white scroll-mt-28">
@@ -381,7 +217,7 @@ return (
 
         <div className="relative w-full h-full rounded-full overflow-hidden border border-gray-200 shadow-md transition-all duration-500 hover:shadow-xl">
   <Image
-    src="/andretomazelafoto.png"
+    src="/andre-tomazela-sobre.webp"
     alt="André Tomazela"
     fill
     priority
@@ -418,7 +254,7 @@ return (
      <div className="mt-7 flex flex-wrap gap-3">
   <Link
     href="/repertorio"
-    className="inline-flex items-center rounded-2xl px-5 py-2.5 text-sm font-medium bg-orange-600 text-white hover:bg-orange-700 transition"
+    className="inline-flex items-center rounded-2xl px-5 py-2.5 text-sm font-medium bg-brand text-white hover:opacity-90 transition"
   >
     Ver repertório
   </Link>
@@ -459,7 +295,7 @@ return (
       {/* CONTATO */}
       <section
         id="contato"
-        className="py-14 md:py-16 bg-gradient-to-t from-orange-50 to-white border-t scroll-mt-28"
+        className="py-14 md:py-16 bg-gradient-to-t from-brand/5 to-white border-t scroll-mt-28"
       >
         <div className="container">
           <h2 className="text-2xl md:text-3xl font-bold">Vamos conversar?</h2>
@@ -513,8 +349,8 @@ return (
         leading-relaxed
         focus:outline-none
         focus:ring-2
-        focus:ring-orange-500/60
-        focus:border-orange-500
+        focus:ring-brand/60
+        focus:border-brand
       "
     />
 

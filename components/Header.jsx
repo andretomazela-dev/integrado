@@ -51,10 +51,6 @@ export default function Header() {
             Manifesto
           </Link>
 
-          <Link href="/lab" className="hover:text-brand transition">
-            LAB
-          </Link>
-
           <Link href="/repertorio" className="hover:text-brand transition">
             Repertório
           </Link>
@@ -80,8 +76,8 @@ export default function Header() {
               ml-2 inline-flex items-center justify-center
               w-9 h-9 rounded-full
               border border-transparent
-              hover:border-orange-500
-              hover:bg-orange-50
+              hover:border-brand
+              hover:bg-brand/5
               transition
             "
           >
@@ -167,13 +163,6 @@ export default function Header() {
               onClick={() => setMenuOpen(false)}
             >
               Manifesto
-            </Link>
-
-            <Link
-              href="/lab"
-              onClick={() => setMenuOpen(false)}
-            >
-              LAB
             </Link>
 
             <Link
