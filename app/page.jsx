@@ -150,7 +150,7 @@ export default function Home() {
         <div className="container">
           <div className="max-w-4xl">
             <h1 className="text-balance text-[34px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0F172A] sm:text-[48px] lg:text-[62px]">
-              Sua empresa sabe quem é. Mas sabe o que comunicar, como e para quem?
+              Comunicação, da estratégia à prática.
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-relaxed text-gray-700 md:text-[20px]">
               Ajudo organizações a definir seu posicionamento, planejar sua comunicação e produzir conteúdo.
