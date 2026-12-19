@@ -156,7 +156,7 @@ export default function Home() {
               Planejo campanhas, escrevo reportagens e desenvolvo conteúdo para marcas e instituições.
             </p>
             <p className="mt-4 text-sm text-gray-600">
-              André Tomazela · jornalista e consultor em comunicação estratégica
+              André Tomazela · jornalista e consultor de comunicação
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#servicos" className="btn btn-primary min-h-11">Como eu trabalho</a>
