@@ -18,6 +18,28 @@ const servicos = [
     "descricao": "Definição do posicionamento, das mensagens centrais e do tom de voz da marca."
   },
   {
+    "titulo": "Criação de conteúdo",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M12 3l1.5 3.5L17 8l-3.5 1.5L12 13l-1.5-3.5L7 8l3.5-1.5L12 3Z"></path>
+      <path d="M19 14l.8 1.8L22 16l-1.8.8L19 19l-.8-2.2L16 16l2.2-.2L19 14Z"></path>
+      </svg>
+    ),
+    "descricao": "Redação e edição de artigos de opinião, reportagens e relatórios anuais."
+  },
+  {
+    "titulo": "Comunicação interna e cultura",
+    icone: (
+      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+      <circle cx="9" cy="7" r="4"></circle>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+      </svg>
+    ),
+    "descricao": "Planejamento de campanhas internas e elaboração de mensagens para equipes e lideranças."
+  },
+  {
     "titulo": "Relações com a imprensa",
     icone: (
       <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -31,7 +53,7 @@ const servicos = [
     "descricao": "Seleção de pautas, preparação de briefings e contato com jornalistas."
   },
   {
-    "titulo": "Conselho e reputação",
+    "titulo": "Comunicação e reputação",
     icone: (
       <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"></path>
@@ -48,28 +70,6 @@ const servicos = [
       </svg>
     ),
     "descricao": "Planejamento de pautas, formatos e frequência de publicação nos canais digitais da marca."
-  },
-  {
-    "titulo": "Comunicação interna e cultura",
-    icone: (
-      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-      <circle cx="9" cy="7" r="4"></circle>
-      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-      </svg>
-    ),
-    "descricao": "Planejamento de campanhas internas e elaboração de mensagens para equipes e lideranças."
-  },
-  {
-    "titulo": "Criação de conteúdo",
-    icone: (
-      <svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 3l1.5 3.5L17 8l-3.5 1.5L12 13l-1.5-3.5L7 8l3.5-1.5L12 3Z"></path>
-      <path d="M19 14l.8 1.8L22 16l-1.8.8L19 19l-.8-2.2L16 16l2.2-.2L19 14Z"></path>
-      </svg>
-    ),
-    "descricao": "Redação e edição de artigos de opinião, reportagens e relatórios anuais."
   }
 ];
 
@@ -187,18 +187,11 @@ export default function Home() {
           <h2 id="servicos-titulo" className="text-2xl font-bold tracking-tight text-[#0F172A] md:text-3xl">O que posso fazer por você</h2>
           <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {cartoesServicos}
-            <li className="flex flex-col items-start gap-4 rounded-2xl bg-brand p-6 text-white lg:col-start-3">
-              <div>
-                <h3 className="text-lg font-semibold">Precisa de algo mais específico?</h3>
-                <p className="mt-2 max-w-prose text-[15px] leading-relaxed">
-                  Projetos editoriais, comunicação institucional e estratégias sob medida para marcas, lideranças e projetos.
-                </p>
-              </div>
-              <a href="#contato" className="btn btn-outline mt-auto min-h-11 border-white font-medium text-white hover:bg-white/10">
-                Vamos conversar
-              </a>
-              </li>
           </ul>
+          <p className="mt-6 text-sm leading-relaxed text-gray-700">
+            Tem outro projeto em mente?{" "}
+            <a href="#contato" className="font-medium underline underline-offset-4 hover:text-brand">Vamos conversar</a>.
+          </p>
         </div>
       </section>
 
