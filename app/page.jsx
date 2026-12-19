@@ -153,10 +153,7 @@ export default function Home() {
               Comunicação, da estratégia à prática.
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-relaxed text-gray-700 md:text-[20px]">
-              Ajudo organizações a definir seu posicionamento, planejar sua comunicação e produzir conteúdo.
-            </p>
-            <p className="mt-4 max-w-2xl text-pretty text-base font-semibold leading-relaxed text-[#0F172A] md:text-lg">
-              O jornalismo como método. A comunicação como estratégia.
+              Planejo campanhas, escrevo reportagens e desenvolvo conteúdo para marcas e instituições.
             </p>
             <p className="mt-4 text-sm text-gray-600">
               André Tomazela · jornalista e consultor em comunicação estratégica
