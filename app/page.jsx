@@ -150,11 +150,13 @@ export default function Home() {
         <div className="container">
           <div className="max-w-4xl">
             <h1 className="text-balance text-[34px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0F172A] sm:text-[48px] lg:text-[62px]">
-              Comunicação estratégica para quem gera impacto real.
+              Sua empresa sabe quem é. Mas sabe o que comunicar, como e para quem?
             </h1>
             <p className="mt-5 max-w-2xl text-pretty text-[17px] leading-relaxed text-gray-700 md:text-[20px]">
-              Desenvolvo estratégias e narrativas para marcas e lideranças
-              que buscam relevância, não apenas visibilidade. Com método e verdade.
+              Ajudo organizações a definir seu posicionamento, planejar sua comunicação e produzir conteúdo.
+            </p>
+            <p className="mt-4 max-w-2xl text-pretty text-base font-semibold leading-relaxed text-[#0F172A] md:text-lg">
+              O jornalismo como método. A comunicação como estratégia.
             </p>
             <p className="mt-4 text-sm text-gray-600">
               André Tomazela · jornalista e consultor em comunicação estratégica
@@ -164,7 +166,7 @@ export default function Home() {
               <Link href="/manifesto" className="btn btn-outline min-h-11 bg-white">O manifesto</Link>
             </div>
             <p className="mt-5 text-sm text-gray-600">
-              São Paulo • Brasil •{" "}
+              São Paulo · Brasil ·{" "}
               <a className="underline" href="mailto:andre@andretomazela.com.br">andre@andretomazela.com.br</a>
             </p>
           </div>
@@ -177,7 +179,7 @@ export default function Home() {
             <p className="text-xs uppercase tracking-wide text-gray-500">Comece por aqui</p>
             <h2 id="como-trabalho-titulo" className="mt-2 text-xl font-semibold tracking-tight text-[#0F172A] md:text-2xl">Sistema de Posicionamento Estratégico</h2>
             <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-gray-700">
-              Transformo o que sua empresa faz em uma comunicação clara, consistente e aplicável.
+              Uma ferramenta interativa para avaliar a comunicação da sua empresa, identificar lacunas e definir prioridades.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/sistema-de-posicionamento-estrategico" className="btn btn-primary min-h-11">Ver como funciona</Link>
