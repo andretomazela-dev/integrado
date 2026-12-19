@@ -15,7 +15,7 @@ const servicos = [
       <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
       </svg>
     ),
-    "descricao": "Definição de uma voz única e coerente. Ajudo a marca a encontrar seu lugar no mercado sem recorrer a fórmulas prontas ou clichês de setor."
+    "descricao": "Definição do posicionamento, das mensagens centrais e do tom de voz da marca."
   },
   {
     "titulo": "Relações com a imprensa",
@@ -28,7 +28,7 @@ const servicos = [
       <path d="M21 16l-13-4"></path>
       </svg>
     ),
-    "descricao": "Curadoria de pautas e gestão de relacionamentos. O foco não é apenas o volume de menções, mas a construção de uma reputação sólida junto a formadores de opinião."
+    "descricao": "Seleção de pautas, preparação de briefings e contato com jornalistas."
   },
   {
     "titulo": "Conselho e reputação",
@@ -38,7 +38,7 @@ const servicos = [
       <path d="M12 8l1.2 2.4 2.6.4-1.9 1.9.5 2.7L12 14.5 9.6 15.4l.5-2.7-1.9-1.9 2.6-.4L12 8Z"></path>
       </svg>
     ),
-    "descricao": "Acompanhamento estratégico para lideranças. Um olhar externo e experiente para antecipar crises e proteger o valor institucional da organização."
+    "descricao": "Orientação a lideranças sobre posicionamentos públicos e preparação de mensagens para situações de crise."
   },
   {
     "titulo": "Presença digital",
@@ -47,7 +47,7 @@ const servicos = [
       <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1-4-4h10a4 4 0 0 1 4 4z"></path>
       </svg>
     ),
-    "descricao": "Estratégias de presença digital que privilegiam a qualidade da interação e a autoridade do discurso em vez do volume vazio de postagens."
+    "descricao": "Planejamento de pautas, formatos e frequência de publicação nos canais digitais da marca."
   },
   {
     "titulo": "Comunicação interna e cultura",
@@ -59,7 +59,7 @@ const servicos = [
       <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
       </svg>
     ),
-    "descricao": "Alinhamento entre o discurso externo e a prática interna. Narrativas que engajam equipes e consolidam a identidade da empresa de dentro para fora."
+    "descricao": "Planejamento de campanhas internas e elaboração de mensagens para equipes e lideranças."
   },
   {
     "titulo": "Criação de conteúdo",
@@ -69,7 +69,7 @@ const servicos = [
       <path d="M19 14l.8 1.8L22 16l-1.8.8L19 19l-.8-2.2L16 16l2.2-.2L19 14Z"></path>
       </svg>
     ),
-    "descricao": "Produção de material com rigor e ponto de vista, de artigos de opinião a relatórios anuais, desenhados para reforçar a credibilidade da marca."
+    "descricao": "Redação e edição de artigos de opinião, reportagens e relatórios anuais."
   }
 ];
 
@@ -160,7 +160,7 @@ export default function Home() {
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#servicos" className="btn btn-primary min-h-11">Como eu trabalho</a>
-              <Link href="/manifesto" className="btn btn-outline min-h-11 bg-white">O manifesto</Link>
+              <Link href="/portfolio" className="btn btn-outline min-h-11 bg-white">Ver portfólio</Link>
             </div>
             <p className="mt-5 text-sm text-gray-600">
               São Paulo · Brasil ·{" "}
@@ -185,10 +185,6 @@ export default function Home() {
           </section>
 
           <h2 id="servicos-titulo" className="text-2xl font-bold tracking-tight text-[#0F172A] md:text-3xl">O que posso fazer por você</h2>
-          <p className="mt-2 text-gray-600 max-w-prose">
-            Serviços desenhados para marcas que buscam relevância em um cenário de excesso de ruído.
-            O objetivo é transformar propósito em autoridade e presença institucional consistente.
-          </p>
           <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {cartoesServicos}
             <li className="flex flex-col items-start gap-4 rounded-2xl bg-brand p-6 text-white lg:col-start-3">
@@ -296,8 +292,7 @@ export default function Home() {
         <div className="container">
           <h2 className="text-2xl md:text-3xl font-bold">Vamos conversar?</h2>
           <p className="mt-2 mb-6 text-gray-700 max-w-prose">
-             Sua marca tem uma história que precisa de clareza?
-            Vamos entender o seu momento e definir o que vem a seguir.
+             Tem uma pauta ou um projeto em mente? Me conte o que você precisa.
           </p>
 
           {!sent ? (
