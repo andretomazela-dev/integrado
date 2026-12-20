@@ -224,15 +224,11 @@ export default function Home() {
 
       <div className="text-gray-700 space-y-5 leading-relaxed">
         <p>
-          Sou jornalista e consultor de comunicação. Ao longo de 20 anos, trabalhei na imprensa e em comunicação corporativa, com passagens por hospitais, farmacêuticas e organizações do terceiro setor.
+          Sou jornalista e consultor de comunicação. Tenho mais de 25 anos de experiência em jornalismo e comunicação institucional, com atuação em hospitais, farmacêuticas, organizações públicas e do terceiro setor.
         </p>
 
         <p>
-          Desenvolvo estratégias de comunicação e projetos editoriais para empresas, organizações e lideranças.
-        </p>
-
-        <p>
-          Como repórter colaborador do <em>Valor Econômico</em>, escrevo sobre temas como emergência climática e transição energética e seus desdobramentos para empresas e para a sociedade.
+          Como repórter, escrevo para o <em>Valor Econômico</em> sobre clima, energia e infraestrutura, com atenção ao que muda para empresas e para a sociedade.
         </p>
       </div>
 
