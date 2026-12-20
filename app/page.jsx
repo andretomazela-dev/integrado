@@ -147,7 +147,7 @@ export default function Home() {
       <Header />
 
       <section id="home" className="border-b border-gray-200 bg-[#F7F7F5] py-10 md:py-16">
-        <div className="container">
+        <div className="container lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 xl:gap-14>
           <div className="max-w-4xl">
             <h1 className="text-balance text-[34px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0F172A] sm:text-[48px] lg:text-[62px]">
               Comunicação, da estratégia à prática.
@@ -167,6 +167,22 @@ export default function Home() {
               <a className="underline" href="mailto:andre@andretomazela.com.br">andre@andretomazela.com.br</a>
             </p>
           </div>
+          <a
+            href="/portfolio#jovens-cientistas"
+            className="group relative mx-auto mt-8 block w-full max-w-[394px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand lg:mt-0 lg:justify-self-center"
+          >
+            <Image
+              src="/home-fac-simile-negocios-sustentaveis.webp"
+              alt="Fac-símile da metade superior da capa do caderno Negócios Sustentáveis do Valor Econômico"
+              width={984}
+              height={800}
+              priority
+              className="block h-auto w-full border border-[#E7E8EA]"
+            />
+            <span className="absolute left-0 top-full mt-2 text-sm leading-5 text-[#B93800] group-hover:underline group-focus-visible:underline">
+              Minha matéria neste especial →
+            </span>
+          </a>
         </div>
       </section>
 

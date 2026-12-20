@@ -18,6 +18,7 @@ const sections = [
     title: "Valor Econômico",
     items: [
       {
+        id: "jovens-cientistas",
         title: "Jovens cientistas testam novos usos para a biodiversidade",
         featured: true,
         featuredSummary: "Apuração e redação sobre pesquisas em bioeconomia no Brasil.",
@@ -355,7 +356,7 @@ function WorkCard({ item, featured = false }) {
   const byline = item.category || [item.edition, item.year].filter(Boolean).join(" · ");
 
   return (
-    <article className="flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+    <article id={featured ? undefined : item.id} className="scroll-mt-28 flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
       <div className="flex items-start gap-4">
         {item.thumbnail && (
           <Image
