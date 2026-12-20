@@ -66,8 +66,7 @@ export default function Footer() {
 />
 
             <p className="mt-6 text-[15px] leading-7 text-white/70 max-w-sm">
-              Comunicação estratégica, conteúdo e posicionamento
-              para marcas, lideranças e projetos com impacto real.
+              Comunicação institucional e jornalismo.
             </p>
           </div>
 
