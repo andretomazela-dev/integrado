@@ -340,68 +340,21 @@ export default function RepertorioPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-24">
-
+        <section className="py-12 md:py-16">
           <div className="container">
+            <div className="flex flex-col items-start gap-5 rounded-[36px] border border-[#1E293B] bg-[#0F172A] px-8 py-7 md:flex-row md:items-center md:justify-between md:gap-8 md:px-12 md:py-8">
+              <h2 className="text-[26px] md:text-[34px] leading-[1.04] tracking-[-0.045em] font-[720] text-white">
+                Tem um desafio de comunicação?
+              </h2>
 
-            <div
-              className="
-                grid items-center gap-12
-                rounded-[36px]
-                border border-[#1E293B]
-                bg-[#0F172A]
-                px-8 py-10
-                md:px-12 md:py-10
-                lg:grid-cols-2
-              "
-            >
-
-              {/* TEXTO */}
-              <div className="max-w-[520px]">
-
-                <h2 className="text-[26px] md:text-[34px] leading-[1.04] tracking-[-0.045em] font-[720] text-white">
-                  Precisa organizar a comunicação do seu negócio, projeto ou marca pessoal?
-                </h2>
-
-                <p className="mt-6 text-[17px] leading-[1.9] text-white/70 max-w-[540px]">
-                  Posso ajudar com posicionamento, clareza de comunicação,
-                  conteúdo estratégico e estruturação narrativa.
-                </p>
-
-                <a
-                  href="/#contato"
-                  className="
-                    mt-9 inline-flex items-center justify-center
-                    rounded-full
-                    bg-[#FF4D00]
-                    px-7 py-3.5
-                    text-[14px]
-                    font-medium
-                    text-white
-                    transition
-                    hover:opacity-90
-                  "
-                >
-                  Vamos conversar
-                </a>
-
-              </div>
-
-              {/* IMAGEM */}
-              <div className="flex justify-center lg:justify-end">
-
-                <img
-                  src="/repertorio/cta-repertorio.png"
-                  alt="Comunicação estratégica"
-                  className="w-full max-w-[380px] h-auto object-contain"
-                />
-
-              </div>
-
+              <a
+                href="/#contato"
+                className="inline-flex shrink-0 items-center justify-center rounded-full bg-[#FF4D00] px-7 py-3.5 text-[14px] font-medium text-white transition hover:opacity-90"
+              >
+                Vamos conversar
+              </a>
             </div>
-
           </div>
-
         </section>
 
       </main>
