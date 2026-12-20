@@ -147,7 +147,7 @@ export default function Home() {
       <Header />
 
       <section id="home" className="border-b border-gray-200 bg-[#F7F7F5] py-10 md:py-16">
-        <div className="container lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 xl:gap-14>
+        <div className="container lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-center lg:gap-10 xl:gap-14">
           <div className="max-w-4xl">
             <h1 className="text-balance text-[34px] font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0F172A] sm:text-[48px] lg:text-[62px]">
               Comunicação, da estratégia à prática.
