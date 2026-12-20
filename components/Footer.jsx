@@ -51,8 +51,8 @@ function IconInstagram(props) {
 export default function Footer() {
   return (
     <footer className="bg-[#0F172A] text-white border-t border-white/10">
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-14">
+      <div className="max-w-7xl mx-auto px-6 py-10 lg:px-10 lg:py-12">
+        <div className="grid grid-cols-1 items-start gap-8 md:grid-cols-3 lg:gap-10">
 
           {/* COLUNA 1 */}
           <div>
@@ -65,7 +65,7 @@ export default function Footer() {
   className="w-auto h-[56px]"
 />
 
-            <p className="mt-6 text-[15px] leading-7 text-white/70 max-w-sm">
+            <p className="max-w-sm pl-1.5 text-[15px] leading-7 text-white/70">
               Comunicação institucional e jornalismo.
             </p>
           </div>
@@ -160,13 +160,9 @@ export default function Footer() {
         </div>
 
         {/* BASE */}
-        <div className="mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div className="mt-8 border-t border-white/10 pt-5">
           <p className="text-xs text-white/40">
             © {new Date().getFullYear()} Tomazela | Estratégia e Conteúdo
-          </p>
-
-          <p className="text-xs text-white/30">
-            Comunicação, conteúdo e posicionamento institucional.
           </p>
         </div>
       </div>
