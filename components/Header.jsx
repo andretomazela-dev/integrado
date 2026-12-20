@@ -47,10 +47,6 @@ export default function Header() {
             Serviços
           </a>
 
-          <Link href="/manifesto" className="hover:text-brand transition">
-            Manifesto
-          </Link>
-
           <Link href="/repertorio" className="hover:text-brand transition">
             Repertório
           </Link>
@@ -157,13 +153,6 @@ export default function Header() {
             >
               Serviços
             </a>
-
-            <Link
-              href="/manifesto"
-              onClick={() => setMenuOpen(false)}
-            >
-              Manifesto
-            </Link>
 
             <Link
               href="/repertorio"

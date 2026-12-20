@@ -85,12 +85,6 @@ export default function Footer() {
                 Serviços
               </Link>
 
-              <Link
-                href="/manifesto"
-                className="text-white/80 hover:text-[#FF4D00] transition"
-              >
-                Manifesto
-              </Link>
 
               <Link
                 href="/repertorio"
