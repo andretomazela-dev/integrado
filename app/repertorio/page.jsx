@@ -8,6 +8,7 @@ export const metadata = {
 };
 
 const trajetoria = [
+  "Jornal da Cidade de Bauru",
   "Hospital São Camilo",
   "Janssen Farmacêutica",
   "Libbs",
@@ -254,7 +255,7 @@ export default function RepertorioPage() {
                 </li>
               ))}
             </ul>
-            <a href="/portfolio" className="mt-7 inline-flex rounded-full border border-[#FFD7C2] bg-white px-5 py-2.5 text-[13px] font-medium text-[#BF4108] transition hover:bg-[#FFF4EE]">
+            <a href="/portfolio" className="btn btn-primary mt-7 min-h-11">
               Ver portfólio completo
             </a>
           </div>
