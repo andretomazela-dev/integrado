@@ -18,6 +18,20 @@ const sections = [
     title: "Valor Econômico",
     items: [
       {
+        id: "cobertura-de-vacinas",
+        thumbnail: { src: "/portfolio/cobertura-de-vacinas.jpg", alt: "Retrato de Isabella Ballalai na reportagem sobre cobertura vacinal" },
+        title: "Iniciativas procuram ampliar cobertura de vacinas",
+        edition: "Tendências do futuro",
+        year: "2026",
+        description: "A matéria mostra como a vacinação nas escolas, a busca ativa de crianças com doses atrasadas e as conversas com famílias ajudam a ampliar a cobertura vacinal.",
+        links: [
+          {
+            title: "Ver edição impressa",
+            url: "https://drive.google.com/file/d/1SKJ1zbyEf4xqU5OidATXA4Xy103Nevji/view"
+          }
+        ]
+      },
+      {
         id: "jovens-cientistas",
         title: "Jovens cientistas testam novos usos para a biodiversidade",
         featured: true,
