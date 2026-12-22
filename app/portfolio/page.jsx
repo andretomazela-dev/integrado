@@ -26,6 +26,10 @@ const sections = [
         description: "A matéria mostra como a vacinação nas escolas, a busca ativa de crianças com doses atrasadas e as conversas com famílias ajudam a ampliar a cobertura vacinal.",
         links: [
           {
+            title: "Ler reportagem",
+            url: "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/iniciativas-procuram-ampliar-cobertura-de-vacinas.ghtml"
+          },
+          {
             title: "Ver edição impressa",
             url: "https://drive.google.com/file/d/1SKJ1zbyEf4xqU5OidATXA4Xy103Nevji/view"
           }
@@ -54,6 +58,7 @@ const sections = [
       {
         title: "Clima encarece prêmios e muda lógica do resseguro",
         thumbnail: { src: "/portfolio/resseguro.jpg", alt: "Retrato usado na reportagem sobre resseguro" },
+        edition: "Seguros e Resseguros",
         year: "2026",
         description: "Com perdas anuais de R$ 60 bilhões, setor enfrenta lacuna de proteção de 91% e adota precificação dinâmica para conter riscos extremos.",
         links: [
@@ -66,6 +71,7 @@ const sections = [
       {
         title: "Infraestrutura brasileira incorpora risco climático e redefine modelo de concessões e investimentos",
         thumbnail: { src: "/portfolio/infraestrutura.jpg", alt: "Retrato da reportagem sobre resiliência na infraestrutura" },
+        edition: "Infraestrutura e Logística",
         year: "2025",
         description: "Após as enchentes no Rio Grande do Sul, governo e concessionárias ampliam recursos e exigências de resiliência.",
         links: [
@@ -78,6 +84,7 @@ const sections = [
       {
         title: "Ritmo para cumprir meta de universalização do saneamento é insuficiente",
         thumbnail: { src: "/portfolio/saneamento.jpg", alt: "Gráficos da reportagem sobre saneamento" },
+        edition: "Saneamento",
         year: "2025",
         description: "Mesmo com ampliação de investimentos e infraestrutura, país ainda avança lentamente e mantém desigualdades regionais.",
         links: [
@@ -90,6 +97,7 @@ const sections = [
       {
         title: "Caem os alertas de desmatamento na Amazônia",
         thumbnail: { src: "/portfolio/amazonia.jpg", alt: "Área desmatada fotografada na reportagem sobre a Amazônia" },
+        edition: "Sustentabilidade",
         year: "2023",
         description: "Queda de 42,5% nos alertas reflete avanço da fiscalização ambiental e ações dos governos federal e estaduais.",
         links: [
