@@ -373,12 +373,12 @@ function PressRelationsSection() {
   );
 }
 
-function WorkCard({ item, featured = false }) {
+function WorkCard({ item, featured = false, children }) {
   const summary = featured ? item.featuredSummary : item.role;
   const byline = item.category || [item.edition, item.year].filter(Boolean).join(" · ");
 
   return (
-    <article id={featured ? undefined : item.id} className="scroll-mt-28 flex min-w-0 flex-col rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8">
+    <article id={featured ? undefined : item.id} className={`scroll-mt-28 min-w-0 rounded-[28px] border border-[#E7E8EA] bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg sm:p-8 ${children ? "grid items-start gap-x-8 lg:grid-cols-2" : "flex flex-col"}`}>
       <div className="flex items-start gap-4">
         {item.thumbnail && (
           <Image
@@ -409,6 +409,7 @@ function WorkCard({ item, featured = false }) {
         <p className="mt-4 text-[14px] leading-relaxed text-[#475569]">{summary}</p>
       )}
 
+      {children && <div className="mt-5 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:mt-0">{children}</div>}
       <ul className="mt-auto space-y-2 pt-6">
         {(featured ? item.links.slice(0, 1) : item.links).map(({ url, title }) => (
           <li key={url}><MaterialLink href={url}>{title}</MaterialLink></li>
@@ -450,12 +451,38 @@ export default function PortfolioPage() {
           </div>
 
           <nav aria-label="Seções do portfólio" className="mt-10 flex flex-wrap gap-3">
+            <a href="#projetos-autorais" className={pillClass}>Projetos autorais</a>
             <a href="#assessoria-de-imprensa" className={pillClass}>Assessoria de Imprensa</a>
             {sections.map(({ id, title }) => (
               <a key={id} href={`#${id}`} className={pillClass}>{title}</a>
             ))}
             <a href="#curriculo-e-acervo" className={pillClass}>Currículo e acervo</a>
           </nav>
+        </section>
+
+        <section id="projetos-autorais" aria-labelledby="projetos-autorais-titulo" className="scroll-mt-24 border-t border-[#E7E8EA] py-14 md:py-20">
+          <div className="container">
+            <h2 id="projetos-autorais-titulo" className={headingClass}>Projetos autorais</h2>
+            <div className="mt-7">
+              <WorkCard item={{
+                id: "mpoxsp",
+                category: "Jornalismo de serviço",
+                title: "MPoxSP | Onde se vacinar",
+                description: "Desenvolvi o MPoxSP para facilitar a busca pela vacina contra mpox em São Paulo. O site reúne informações atualizadas por unidade de saúde, com foco em quem procura a primeira dose, e orienta a seguir o retorno agendado pela equipe de saúde para a segunda dose. Quem busca a primeira dose pode receber alertas gratuitos de disponibilidade por região ou unidade de saúde.",
+                links: [{ title: "Acessar o MPoxSP", url: "https://mpoxsp.com.br/" }]
+              }}>
+                <a href="https://mpoxsp.com.br/" target="_blank" rel="noopener noreferrer" className="block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
+                  <Image
+                src="/portfolio/mpoxsp-desktop.jpg"
+                alt="Acessar o MPoxSP, mostrado na captura da página inicial"
+                width={1320}
+                height={545}
+                className="h-auto w-full rounded-2xl border border-[#E7E8EA]"
+              />
+                </a>
+              </WorkCard>
+            </div>
+          </div>
         </section>
 
         <PressRelationsSection />

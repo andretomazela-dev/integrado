@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -240,6 +241,28 @@ export default function RepertorioPage() {
 
           </div>
 
+        </section>
+
+        <section aria-labelledby="mpoxsp-titulo" className="border-b border-[#E7E8EA] bg-[#F7F7F5] py-10 md:py-12">
+          <div className="container">
+            <div className="grid max-w-3xl items-center gap-6 rounded-[28px] border border-[#E7E8EA] bg-white p-6 sm:grid-cols-[7rem_1fr] sm:p-8">
+              <a href="https://mpoxsp.com.br/" target="_blank" rel="noopener noreferrer" className="block w-28 max-w-full rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">
+                <Image
+                  src="/portfolio/mpoxsp-celular.jpg"
+                  alt="Acessar o site MPoxSP, mostrado na tela de celular"
+                  width={780}
+                  height={1500}
+                  className="block h-auto w-full rounded-xl border border-[#E7E8EA]"
+                />
+              </a>
+              <div>
+                <p className="mb-3 text-[11px] uppercase tracking-[0.14em] text-[#64748B]">Projeto autoral</p>
+                <h2 id="mpoxsp-titulo" className="text-xl font-semibold tracking-[-0.02em] text-[#0F172A]">MPoxSP | Onde se vacinar</h2>
+                <p className="mt-3 text-[15px] leading-relaxed text-[#475569]">Consulta por unidade de saúde em São Paulo e alertas gratuitos de disponibilidade da primeira dose por região ou unidade.</p>
+                <a href="/portfolio#mpoxsp" className="mt-4 inline-flex font-semibold text-[#BF4108] underline-offset-4 hover:underline">Ver projeto no portfólio</a>
+              </div>
+            </div>
+          </div>
         </section>
 
         <section aria-labelledby="publicacoes-titulo" className="border-b border-[#E7E8EA] py-14 md:py-20">
