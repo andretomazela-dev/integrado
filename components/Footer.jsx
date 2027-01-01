@@ -147,7 +147,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.instagram.com/andre.tomazela/"
+                href="https://www.instagram.com/tomazela.ec/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
